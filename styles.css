@@ -30,19 +30,19 @@
   --cta-ink: #ffffff;
   --cta-hover: #262a34;
 
-  --hero-opacity: 0.34;
-  --hero-filter: saturate(0.92);
+  --hero-opacity: 0.56;
+  --hero-filter: saturate(0.96);
   --hero-grad-x: linear-gradient(
     95deg,
-    rgba(255, 255, 255, 0.86) 0%,
-    rgba(255, 255, 255, 0.66) 48%,
-    rgba(255, 255, 255, 0.22) 100%
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(255, 255, 255, 0.52) 44%,
+    rgba(255, 255, 255, 0.06) 100%
   );
   --hero-grad-y: linear-gradient(
     to bottom,
-    rgba(255, 255, 255, 0.14) 0%,
-    rgba(255, 255, 255, 0.06) 40%,
-    rgba(255, 255, 255, 0.78) 78%,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.02) 48%,
+    rgba(255, 255, 255, 0.72) 82%,
     var(--bg) 100%
   );
 
@@ -84,19 +84,19 @@
     --cta-ink: #0b0d10;
     --cta-hover: #dce0e6;
 
-    --hero-opacity: 0.24;
-    --hero-filter: brightness(0.85) saturate(0.9);
+    --hero-opacity: 0.42;
+    --hero-filter: brightness(0.88) saturate(0.94);
     --hero-grad-x: linear-gradient(
       95deg,
-      rgba(11, 13, 16, 0.88) 0%,
-      rgba(11, 13, 16, 0.72) 48%,
-      rgba(11, 13, 16, 0.36) 100%
+      rgba(11, 13, 16, 0.86) 0%,
+      rgba(11, 13, 16, 0.58) 44%,
+      rgba(11, 13, 16, 0.14) 100%
     );
     --hero-grad-y: linear-gradient(
       to bottom,
-      rgba(11, 13, 16, 0.16) 0%,
-      rgba(11, 13, 16, 0.12) 40%,
-      rgba(11, 13, 16, 0.82) 78%,
+      rgba(11, 13, 16, 0.10) 0%,
+      rgba(11, 13, 16, 0.05) 48%,
+      rgba(11, 13, 16, 0.78) 82%,
       var(--bg) 100%
     );
 
@@ -306,7 +306,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 56% 44%;
+  object-position: 54% 62%;
   opacity: var(--hero-opacity);
   filter: var(--hero-filter);
 }
@@ -333,7 +333,7 @@ button {
 }
 
 .hero-copy {
-  max-width: 720px;
+  max-width: 600px;
 }
 
 .status-pill {
@@ -452,6 +452,15 @@ button {
   letter-spacing: -0.02em;
   color: var(--ink);
   line-height: 1.25;
+}
+
+.kpi-value sup,
+.project-badge sup {
+  font-size: 0.6em;
+  vertical-align: super;
+  line-height: 0;
+  font-weight: 600;
+  margin-left: 1px;
 }
 
 .kpi-label {
@@ -1007,7 +1016,7 @@ button {
   }
 
   .hero-bg-img {
-    object-position: 60% 42%;
+    object-position: 58% 58%;
   }
 
   .section {
