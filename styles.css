@@ -30,16 +30,15 @@
   --cta-ink: #ffffff;
   --cta-hover: #262a34;
 
-  --hero-opacity: 0.62;
+  --hero-opacity: 0.56;
   --hero-filter: saturate(0.96);
   --hero-grad-x: linear-gradient(
     90deg,
     var(--bg) 0%,
     var(--bg) 23%,
-    rgba(255, 255, 255, 0.88) 38%,
-    rgba(255, 255, 255, 0.42) 56%,
-    rgba(255, 255, 255, 0.04) 76%,
-    rgba(255, 255, 255, 0.04) 100%
+    rgba(255, 255, 255, 0.82) 34%,
+    rgba(255, 255, 255, 0.35) 48%,
+    rgba(255, 255, 255, 0) 60%
   );
   --hero-grad-y: linear-gradient(
     to bottom,
@@ -87,16 +86,15 @@
     --cta-ink: #0b0d10;
     --cta-hover: #dce0e6;
 
-    --hero-opacity: 0.46;
+    --hero-opacity: 0.44;
     --hero-filter: brightness(0.9) saturate(0.95);
     --hero-grad-x: linear-gradient(
       90deg,
       var(--bg) 0%,
       var(--bg) 23%,
-      rgba(11, 13, 16, 0.9) 38%,
-      rgba(11, 13, 16, 0.5) 56%,
-      rgba(11, 13, 16, 0.12) 76%,
-      rgba(11, 13, 16, 0.12) 100%
+      rgba(11, 13, 16, 0.84) 34%,
+      rgba(11, 13, 16, 0.4) 48%,
+      rgba(11, 13, 16, 0) 60%
     );
     --hero-grad-y: linear-gradient(
       to bottom,
@@ -312,6 +310,7 @@ button {
   position: absolute;
   top: 0;
   right: 0;
+  z-index: 0;
   width: 78%;
   height: 100%;
   object-fit: cover;
@@ -325,6 +324,7 @@ button {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 1;
   pointer-events: none;
 }
 
