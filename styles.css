@@ -30,19 +30,22 @@
   --cta-ink: #ffffff;
   --cta-hover: #262a34;
 
-  --hero-opacity: 0.56;
+  --hero-opacity: 0.62;
   --hero-filter: saturate(0.96);
   --hero-grad-x: linear-gradient(
-    95deg,
-    rgba(255, 255, 255, 0.84) 0%,
-    rgba(255, 255, 255, 0.52) 44%,
-    rgba(255, 255, 255, 0.06) 100%
+    90deg,
+    var(--bg) 0%,
+    var(--bg) 23%,
+    rgba(255, 255, 255, 0.88) 38%,
+    rgba(255, 255, 255, 0.42) 56%,
+    rgba(255, 255, 255, 0.04) 76%,
+    rgba(255, 255, 255, 0.04) 100%
   );
   --hero-grad-y: linear-gradient(
     to bottom,
-    rgba(255, 255, 255, 0.08) 0%,
-    rgba(255, 255, 255, 0.02) 48%,
-    rgba(255, 255, 255, 0.72) 82%,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.02) 52%,
+    rgba(255, 255, 255, 0.74) 84%,
     var(--bg) 100%
   );
 
@@ -84,19 +87,22 @@
     --cta-ink: #0b0d10;
     --cta-hover: #dce0e6;
 
-    --hero-opacity: 0.42;
-    --hero-filter: brightness(0.88) saturate(0.94);
+    --hero-opacity: 0.46;
+    --hero-filter: brightness(0.9) saturate(0.95);
     --hero-grad-x: linear-gradient(
-      95deg,
-      rgba(11, 13, 16, 0.86) 0%,
-      rgba(11, 13, 16, 0.58) 44%,
-      rgba(11, 13, 16, 0.14) 100%
+      90deg,
+      var(--bg) 0%,
+      var(--bg) 23%,
+      rgba(11, 13, 16, 0.9) 38%,
+      rgba(11, 13, 16, 0.5) 56%,
+      rgba(11, 13, 16, 0.12) 76%,
+      rgba(11, 13, 16, 0.12) 100%
     );
     --hero-grad-y: linear-gradient(
       to bottom,
-      rgba(11, 13, 16, 0.10) 0%,
-      rgba(11, 13, 16, 0.05) 48%,
-      rgba(11, 13, 16, 0.78) 82%,
+      rgba(11, 13, 16, 0.08) 0%,
+      rgba(11, 13, 16, 0.04) 52%,
+      rgba(11, 13, 16, 0.78) 84%,
       var(--bg) 100%
     );
 
@@ -303,10 +309,13 @@ button {
 }
 
 .hero-bg-img {
-  width: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 78%;
   height: 100%;
   object-fit: cover;
-  object-position: 54% 62%;
+  object-position: 50% 39%;
   opacity: var(--hero-opacity);
   filter: var(--hero-filter);
 }
@@ -333,7 +342,7 @@ button {
 }
 
 .hero-copy {
-  max-width: 600px;
+  max-width: 550px;
 }
 
 .status-pill {
@@ -589,6 +598,23 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.project-media--pcb {
+  background: #ffffff;
+  padding: 10px;
+}
+
+.project-media--pcb img {
+  object-fit: contain;
+}
+
+.project-media--galaxy {
+  background: #14132a;
+}
+
+.project-media--galaxy img {
+  object-fit: contain;
 }
 
 .project-media svg {
@@ -1016,7 +1042,12 @@ button {
   }
 
   .hero-bg-img {
-    object-position: 58% 58%;
+    width: 100%;
+    object-position: 58% 42%;
+  }
+
+  .hero-copy {
+    max-width: 100%;
   }
 
   .section {
