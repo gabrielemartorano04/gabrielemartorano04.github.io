@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
   <title>Gabriele Martorano — AI, Smart Wearables &amp; Autonomous Systems</title>
   <meta
     name="description"
@@ -15,16 +16,6 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles.css" />
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem("gm-theme");
-        if (saved === "dark" || saved === "light") {
-          document.documentElement.setAttribute("data-theme", saved);
-        }
-      } catch (e) {}
-    })();
-  </script>
 </head>
 <body>
   <header class="site-header">
@@ -33,22 +24,17 @@
       <div class="nav-right">
         <nav aria-label="Primary navigation">
           <ul class="nav-links">
-            <li><a href="#focus">Focus</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#focus" data-i18n="nav_focus">Focus</a></li>
+            <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+            <li><a href="#education" data-i18n="nav_education">Education</a></li>
+            <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
           </ul>
         </nav>
-        <button
-          id="theme-toggle"
-          class="theme-toggle"
-          type="button"
-          aria-label="Toggle color theme"
-        >
-          <span id="theme-icon" aria-hidden="true">☾</span>
-          <span id="theme-label">Dark</span>
-        </button>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button class="lang-btn" type="button" data-lang="it" aria-pressed="false">IT</button>
+          <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+        </div>
       </div>
     </div>
   </header>
@@ -57,67 +43,79 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container">
-        <div class="status-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>Milan, Italy · Open to International Opportunities</span>
-        </div>
+        <div class="hero-top">
+          <div class="hero-copy">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="hero_status">Milan, Italy · Open to International Opportunities</span>
+            </div>
 
-        <h1 class="hero-title">Gabriele Martorano</h1>
+            <h1 class="hero-title">Gabriele Martorano</h1>
 
-        <p class="hero-headline">
-          MSc Computer Science &amp; Engineering student at
-          <strong>Politecnico di Milano</strong> — focusing on
-          <strong>Applied AI</strong>, <strong>Computer Vision</strong>,
-          <strong>Smart Wearables (EssilorLuxottica)</strong>, and
-          <strong>Autonomous Systems</strong>.
-        </p>
+            <p class="hero-headline" data-i18n-html="hero_headline">
+              MSc Computer Science &amp; Engineering student at
+              <strong>Politecnico di Milano</strong> — focusing on
+              <strong>Applied AI</strong>, <strong>Computer Vision</strong>,
+              <strong>Smart Wearables (EssilorLuxottica)</strong>, and
+              <strong>Autonomous Systems</strong>.
+            </p>
 
-        <div class="hero-actions">
-          <a
-            class="btn btn-primary"
-            href="./Gabriele_Martorano_CV.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Download CV (PDF)
-          </a>
-          <a
-            class="btn"
-            href="https://www.linkedin.com/in/gabrielemartorano/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            LinkedIn
-          </a>
-          <a
-            class="btn"
-            href="https://github.com/gabrielemartorano04"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
-          <a class="btn" href="mailto:gabrielemartorano04@gmail.com">
-            Email
-          </a>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="./Gabriele_Martorano_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="cta_cv"
+              >
+                Download CV (PDF)
+              </a>
+              <a
+                class="btn"
+                href="https://www.linkedin.com/in/gabrielemartorano/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a
+                class="btn"
+                href="https://github.com/gabrielemartorano04"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+              <a class="btn" href="mailto:gabrielemartorano04@gmail.com" data-i18n="cta_email">
+                Email
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-photo-frame">
+            <img
+              src="./hero-photo.jpg"
+              alt="Gabriele Martorano at Politecnico di Milano"
+            />
+          </figure>
         </div>
 
         <div class="kpi-grid" aria-label="Key academic and engineering highlights">
           <div class="kpi-card">
             <div class="kpi-value">2nd / 176</div>
-            <div class="kpi-label">Deep Learning CV Challenge</div>
+            <div class="kpi-label" data-i18n="kpi_1_label">Deep Learning CV Challenge</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-value">25.78 / 30</div>
-            <div class="kpi-label">MSc GPA · PoliMi (94.53/110)</div>
+            <div class="kpi-label" data-i18n="kpi_2_label">MSc GPA · Politecnico di Milano</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-value">EssilorLuxottica</div>
-            <div class="kpi-label">Smart Wearables Program</div>
+            <div class="kpi-label" data-i18n="kpi_3_label">Smart Wearables Program</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-value">3.50 / 4.30</div>
-            <div class="kpi-label">Exchange · Ontario Tech (CA)</div>
+            <div class="kpi-label" data-i18n="kpi_4_label">Exchange · Ontario Tech (CA)</div>
           </div>
         </div>
       </div>
@@ -128,9 +126,9 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">01 / Engineering Direction</span>
-            <h2 class="section-title">Focus Areas</h2>
-            <p class="section-subtitle">
+            <span class="section-kicker" data-i18n="focus_kicker">01 / Engineering Direction</span>
+            <h2 class="section-title" data-i18n="focus_title">Focus Areas</h2>
+            <p class="section-subtitle" data-i18n="focus_subtitle">
               Bridging machine learning, sensor hardware, and real-world system validation rather than pure software engineering.
             </p>
           </div>
@@ -139,24 +137,24 @@
         <div class="focus-grid">
           <article class="focus-card">
             <span class="focus-index">01</span>
-            <h3>Applied AI &amp; Computer Vision</h3>
-            <p>
+            <h3 data-i18n="focus_1_title">Applied AI &amp; Computer Vision</h3>
+            <p data-i18n="focus_1_desc">
               End-to-end PyTorch perception pipelines, domain-shift robustness, multi-agent coordination, and data-driven modeling validated with rigorous quantitative benchmarks.
             </p>
           </article>
 
           <article class="focus-card">
             <span class="focus-index">02</span>
-            <h3>Smart Wearables &amp; Edge Systems</h3>
-            <p>
-              Interdisciplinary Politecnico di Milano &times; EssilorLuxottica track combining INT8 real-time AR holography models with event-driven STM32 sensor firmware.
+            <h3 data-i18n="focus_2_title">Smart Wearables &amp; Edge Systems</h3>
+            <p data-i18n="focus_2_desc">
+              Interdisciplinary Politecnico di Milano × EssilorLuxottica track combining INT8 real-time AR holography models with event-driven STM32 sensor firmware.
             </p>
           </article>
 
           <article class="focus-card">
             <span class="focus-index">03</span>
-            <h3>Autonomous Systems &amp; Control</h3>
-            <p>
+            <h3 data-i18n="focus_3_title">Autonomous Systems &amp; Control</h3>
+            <p data-i18n="focus_3_desc">
               Monocular ADAS perception (ACC/AEB) and longitudinal control validation across real driving datasets, 3D closed-loop physics, and MATLAB stability analysis.
             </p>
           </article>
@@ -169,22 +167,23 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">02 / Selected Work</span>
-            <h2 class="section-title">Selected Projects</h2>
-            <p class="section-subtitle">
-              Hands-on systems built across computer vision, autonomous driving control, optical AR holography, and STM32 embedded hardware.
+            <span class="section-kicker" data-i18n="proj_kicker">02 / Portfolio</span>
+            <h2 class="section-title" data-i18n="proj_title">Projects</h2>
+            <p class="section-subtitle" data-i18n="proj_subtitle">
+              Hands-on systems built across computer vision, autonomous driving control, optical AR holography, STM32 firmware, and distributed software.
             </p>
           </div>
 
           <div class="filter-bar" role="group" aria-label="Filter projects by domain">
-            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
-            <button class="filter-btn" type="button" data-filter="ai">AI &amp; Vision</button>
-            <button class="filter-btn" type="button" data-filter="wearables">Wearables &amp; Embedded</button>
-            <button class="filter-btn" type="button" data-filter="autonomous">Autonomous &amp; Systems</button>
+            <button class="filter-btn is-active" type="button" data-filter="all" data-i18n="filter_all">All</button>
+            <button class="filter-btn" type="button" data-filter="ai" data-i18n="filter_ai">AI &amp; Vision</button>
+            <button class="filter-btn" type="button" data-filter="wearables" data-i18n="filter_wearables">Wearables &amp; Embedded</button>
+            <button class="filter-btn" type="button" data-filter="autonomous" data-i18n="filter_autonomous">Autonomous &amp; Systems</button>
+            <button class="filter-btn" type="button" data-filter="software" data-i18n="filter_software">Software &amp; Verification</button>
           </div>
         </div>
 
-        <div class="projects-grid">
+        <div class="projects-grid" data-projects-grid>
           <!-- Project 1: AN2DL -->
           <article class="project-card" data-categories="ai">
             <div class="project-media">
@@ -197,10 +196,10 @@
             <div class="project-body">
               <div class="project-meta-row">
                 <span class="project-tag">Computer Vision · PyTorch</span>
-                <span class="project-badge">2nd / 176 Teams</span>
+                <span class="project-badge" data-i18n="p1_badge">2nd / 176 Teams</span>
               </div>
-              <h3 class="project-title">Deep Learning Galaxy Classification</h3>
-              <p class="project-desc">
+              <h3 class="project-title" data-i18n="p1_title">Deep Learning Galaxy Classification</h3>
+              <p class="project-desc" data-i18n="p1_desc">
                 Engineered an end-to-end PyTorch/timm perception pipeline with DINOv2 outlier forensics, domain-shift training, Noisy Student self-training across 7 ConvNeXt/ViT backbones, 24-view TTA, and calibrated stacking.
               </p>
               <div class="metric-pills">
@@ -214,6 +213,7 @@
                   href="https://github.com/gabrielemartorano04/AN2DL_TheRegressors_26-27"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-i18n="view_github"
                 >
                   View on GitHub &rarr;
                 </a>
@@ -236,16 +236,12 @@
                   <line x1="384" y1="0" x2="384" y2="360" />
                   <line x1="512" y1="0" x2="512" y2="360" />
                 </g>
-                <!-- Ego & lead vehicle schematic -->
                 <rect x="76" y="214" width="96" height="44" rx="8" stroke="currentColor" stroke-width="2" />
                 <rect x="444" y="214" width="96" height="44" rx="8" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4" />
-                <!-- Camera frustum -->
                 <polygon points="172,226 444,174 444,274 172,246" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
-                <!-- Longitudinal distance line -->
                 <line x1="172" y1="236" x2="444" y2="236" stroke="#0066cc" stroke-width="2" stroke-dasharray="5 5" />
                 <circle cx="172" cy="236" r="4" fill="#0066cc" />
                 <circle cx="444" cy="236" r="4" fill="#0066cc" />
-                <!-- Top telemetry callout -->
                 <rect x="76" y="64" width="220" height="72" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.18" />
                 <text x="96" y="94" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600">LONGITUDINAL ADAS</text>
                 <text x="96" y="118" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">-84% Depth Error · 93° Margin</text>
@@ -257,19 +253,19 @@
             <div class="project-body">
               <div class="project-meta-row">
                 <span class="project-tag">ADAS · Python &amp; MATLAB</span>
-                <span class="project-badge project-badge--private">Code Private · Pending Exam</span>
+                <span class="project-badge project-badge--private" data-i18n="p2_badge">Code Private · Pending Exam</span>
               </div>
-              <h3 class="project-title">Autonomous Vehicles — Vision-Only ACC &amp; AEB</h3>
-              <p class="project-desc">
+              <h3 class="project-title" data-i18n="p2_title">Autonomous Vehicles — Vision-Only ACC &amp; AEB</h3>
+              <p class="project-desc" data-i18n="p2_desc">
                 Designed a monocular perception and longitudinal control pipeline (YOLOv8n + BoT-SORT, pitch-compensated pinhole depth, 3-state ACC/AEB controller). Validated on nuScenes (70.1% vs 9.0% recall over IPM BEV, 0 false stops), MetaDrive 3D physics, and MATLAB stability analysis.
               </p>
               <div class="metric-pills">
-                <span class="metric-pill">-84% Braking Depth Error</span>
+                <span class="metric-pill" data-i18n="p2_m1">-84% Braking Depth Error</span>
                 <span class="metric-pill">10/10 MetaDrive</span>
-                <span class="metric-pill">93° Phase Margin</span>
+                <span class="metric-pill" data-i18n="p2_m3">93° Phase Margin</span>
               </div>
               <div class="project-footer">
-                <span class="project-note">Repository private until exam defense</span>
+                <span class="project-note" data-i18n="p2_note">Repository private until exam defense</span>
               </div>
             </div>
           </article>
@@ -279,12 +275,10 @@
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
-                <!-- Optical diffraction / wavefront rings -->
                 <circle cx="200" cy="180" r="110" stroke="currentColor" stroke-opacity="0.14" stroke-width="1.5" />
                 <circle cx="200" cy="180" r="80" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
                 <circle cx="200" cy="180" r="50" stroke="#0066cc" stroke-opacity="0.55" stroke-width="1.75" />
                 <circle cx="200" cy="180" r="20" stroke="#0066cc" stroke-width="2" />
-                <!-- Ray paths to focal planes -->
                 <line x1="200" y1="130" x2="450" y2="108" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
                 <line x1="200" y1="180" x2="450" y2="180" stroke="#0066cc" stroke-width="2" />
                 <line x1="200" y1="230" x2="450" y2="252" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
@@ -298,15 +292,15 @@
             <div class="project-body">
               <div class="project-meta-row">
                 <span class="project-tag">AR Wearables · PyTorch INT8</span>
-                <span class="project-badge">Real-Time Optical Sim</span>
+                <span class="project-badge" data-i18n="p3_badge">Real-Time Optical Sim</span>
               </div>
-              <h3 class="project-title">Real-Time Neural Holography Simulator</h3>
-              <p class="project-desc">
+              <h3 class="project-title" data-i18n="p3_title">Real-Time Neural Holography Simulator</h3>
+              <p class="project-desc" data-i18n="p3_desc">
                 Benchmarked classical Gerchberg-Saxton optimization against a compact INT8-quantized neural computer-generated holography model (~53 KB for on-chip AR edge memory) with interactive live 3D optical refocusing.
               </p>
               <div class="metric-pills">
                 <span class="metric-pill">~53 KB INT8</span>
-                <span class="metric-pill">Live 3D Refocusing</span>
+                <span class="metric-pill" data-i18n="p3_m2">Live 3D Refocusing</span>
                 <span class="metric-pill">AR Edge Memory</span>
               </div>
               <div class="project-footer">
@@ -315,6 +309,7 @@
                   href="https://github.com/gabrielemartorano04/GabrieleMartorano_ADH_26-27"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-i18n="view_github"
                 >
                   View on GitHub &rarr;
                 </a>
@@ -327,11 +322,9 @@
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
-                <!-- MCU Center -->
                 <rect x="240" y="106" width="160" height="148" rx="14" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="2" />
                 <text x="272" y="172" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="600">STM32F401RE</text>
                 <text x="276" y="198" fill="#0066cc" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">IRQ &amp; DMA Core</text>
-                <!-- Left Peripheral Pins -->
                 <line x1="156" y1="136" x2="240" y2="136" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
                 <line x1="156" y1="180" x2="240" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
                 <line x1="156" y1="224" x2="240" y2="224" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
@@ -341,7 +334,6 @@
                 <text x="95" y="184" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">I2C LIS2DE</text>
                 <rect x="76" y="208" width="80" height="32" rx="6" stroke="currentColor" stroke-opacity="0.28" />
                 <text x="97" y="228" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">ADC / PWM</text>
-                <!-- Right Peripheral Pins -->
                 <line x1="400" y1="136" x2="484" y2="136" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
                 <line x1="400" y1="180" x2="484" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
                 <line x1="400" y1="224" x2="484" y2="224" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
@@ -356,10 +348,10 @@
             <div class="project-body">
               <div class="project-meta-row">
                 <span class="project-tag">Embedded Firmware · STM32 / C</span>
-                <span class="project-badge">17 Projects · 11 Modules</span>
+                <span class="project-badge" data-i18n="p4_badge">17 Projects · 11 Modules</span>
               </div>
-              <h3 class="project-title">Embedded Sensor Systems Firmware (STM32)</h3>
-              <p class="project-desc">
+              <h3 class="project-title" data-i18n="p4_title">Embedded Sensor Systems Firmware (STM32)</h3>
+              <p class="project-desc" data-i18n="p4_desc">
                 Built 17 event-driven firmware projects across 11 modules on STM32F401RE (STM32CubeMX, CMake/Ninja) implementing interrupt- and DMA-based sensor and actuator interfaces (ADC ping-pong DMA, PWM, UART, I2C LM75B/LIS2DE, SPI 74HC595, keypad, IR).
               </p>
               <div class="metric-pills">
@@ -373,6 +365,7 @@
                   href="https://github.com/gabrielemartorano04/GabrieleMartorano_SensorSystems_26-27"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-i18n="view_github"
                 >
                   View on GitHub &rarr;
                 </a>
@@ -392,16 +385,16 @@
             <div class="project-body">
               <div class="project-meta-row">
                 <span class="project-tag">Multi-Agent AI · Python</span>
-                <span class="project-badge">48h Hackathon</span>
+                <span class="project-badge" data-i18n="p5_badge">48h Hackathon</span>
               </div>
-              <h3 class="project-title">MACH Hackathon — Multi-Agent Healthcare AI</h3>
-              <p class="project-desc">
+              <h3 class="project-title" data-i18n="p5_title">MACH Hackathon — Multi-Agent Healthcare AI</h3>
+              <p class="project-desc" data-i18n="p5_desc">
                 Co-architected and pitched a 5-agent healthcare coordination network (ASST Brera / Project NANDA) in 48 hours, featuring P1–P3 safety guardrails, PII stripping, 133 passing tests, and 2,176 cases/min burst throughput.
               </p>
               <div class="metric-pills">
-                <span class="metric-pill">5-Agent Network</span>
-                <span class="metric-pill">133 Tests</span>
-                <span class="metric-pill">2,176 Cases/min</span>
+                <span class="metric-pill" data-i18n="p5_m1">5-Agent Network</span>
+                <span class="metric-pill" data-i18n="p5_m2">133 Tests</span>
+                <span class="metric-pill" data-i18n="p5_m3">2,176 Cases/min</span>
               </div>
               <div class="project-footer">
                 <a
@@ -409,6 +402,7 @@
                   href="https://github.com/gabrielemartorano04/MACH_cmdCcmdV"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-i18n="view_github"
                 >
                   View on GitHub &rarr;
                 </a>
@@ -417,13 +411,30 @@
           </article>
         </div>
 
-        <!-- Additional Engineering Foundations -->
+        <!-- Additional Academic & Software Projects (7 items from LinkedIn/GitHub, excluding Cloud/Kubernetes) -->
         <div class="foundations-wrap" data-foundations-wrap>
           <div class="foundations-header">
-            <h3>Additional Engineering Foundations</h3>
-            <span>Core ML, digital hardware architecture, and C algorithmic optimization</span>
+            <h3 data-i18n="more_title">Additional Academic &amp; Software Projects</h3>
+            <span data-i18n="more_subtitle">Distributed Java systems, formal verification, ML modeling, cryptography, VHDL &amp; C algorithms</span>
           </div>
           <div class="foundations-grid">
+            <a
+              class="foundation-item"
+              data-categories="software"
+              href="https://github.com/gabrielemartorano04/ing-sw-2025-Lorusso-Manzoni-Martorano-Morciano"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <div class="foundation-meta">Java · Socket &amp; RMI · MVC</div>
+                <div class="foundation-title" data-i18n="f1_title">Galaxy Trucker — Distributed Multiplayer Game</div>
+                <div class="foundation-sub" data-i18n="f1_desc">
+                  4-person Agile team project converting the board game into Java with client-server Socket &amp; RMI networking, MVC architecture, CLI &amp; GUI, and UML/JavaDoc.
+                </div>
+              </div>
+              <span class="foundation-arrow" data-i18n="view_github">View on GitHub &rarr;</span>
+            </a>
+
             <a
               class="foundation-item"
               data-categories="ai"
@@ -432,38 +443,98 @@
               rel="noopener noreferrer"
             >
               <div>
-                <div class="foundation-title">Telco Churn ML Predictor</div>
-                <div class="foundation-sub">CatBoost, Random Forest, and MLP feature modeling pipeline.</div>
+                <div class="foundation-meta">Python · Ontario Tech</div>
+                <div class="foundation-title" data-i18n="f2_title">Telco Churn ML Predictor</div>
+                <div class="foundation-sub" data-i18n="f2_desc">
+                  Predictive customer retention pipeline with feature engineering and hyperparameter tuning across CatBoost, Random Forest, and MLP.
+                </div>
               </div>
-              <span class="foundation-arrow">GitHub &rarr;</span>
+              <span class="foundation-arrow" data-i18n="view_github">View on GitHub &rarr;</span>
             </a>
 
             <a
               class="foundation-item"
-              data-categories="autonomous wearables"
+              data-categories="autonomous software"
+              href="https://github.com/gabrielemartorano04/LorussoMartorano"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <div class="foundation-meta">Alloy · Formal Methods</div>
+                <div class="foundation-title" data-i18n="f3_title">Mobility App Verification (Best Bike Paths)</div>
+                <div class="foundation-sub" data-i18n="f3_desc">
+                  Formal system specification and static analysis in Alloy using predicate logic and Control Flow Graphs to prevent deadlocks and state inconsistencies.
+                </div>
+              </div>
+              <span class="foundation-arrow" data-i18n="view_github">View on GitHub &rarr;</span>
+            </a>
+
+            <a
+              class="foundation-item"
+              data-categories="software"
+              href="https://github.com/gabrielemartorano04/project_TIW"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <div class="foundation-meta">Java EE · MySQL · JS</div>
+                <div class="foundation-title" data-i18n="f4_title">Full-Stack Music Playlist Web App</div>
+                <div class="foundation-sub" data-i18n="f4_desc">
+                  Dual-architecture web platform built with Java Servlets, JDBC, Thymeleaf &amp; MySQL alongside a Vanilla JS AJAX SPA with drag-and-drop reordering.
+                </div>
+              </div>
+              <span class="foundation-arrow" data-i18n="view_github">View on GitHub &rarr;</span>
+            </a>
+
+            <a
+              class="foundation-item"
+              data-categories="software"
+              href="https://github.com/gabrielemartorano04/GabrieleMartorano_ComputerSecurity_25-26"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <div class="foundation-meta">Python · Applied Crypto</div>
+                <div class="foundation-title" data-i18n="f5_title">Secure Purchase Order System</div>
+                <div class="foundation-sub" data-i18n="f5_desc">
+                  Hybrid cryptographic application combining RSA-2048, AES-256-CBC, and SHA-256 digital signatures with replay-attack protection (Ontario Tech).
+                </div>
+              </div>
+              <span class="foundation-arrow" data-i18n="view_github">View on GitHub &rarr;</span>
+            </a>
+
+            <a
+              class="foundation-item"
+              data-categories="wearables autonomous"
               href="https://github.com/gabrielemartorano04/MartoranoLorusso_RL_24-25"
               target="_blank"
               rel="noopener noreferrer"
             >
               <div>
-                <div class="foundation-title">Digital Hardware Architecture (VHDL)</div>
-                <div class="foundation-sub">Custom digital logic synthesis optimizing gate utilization and cycle latency.</div>
+                <div class="foundation-meta">VHDL · Hardware Logic</div>
+                <div class="foundation-title" data-i18n="f6_title">Digital Hardware Architecture (VHDL)</div>
+                <div class="foundation-sub" data-i18n="f6_desc">
+                  Custom digital logic circuits designed, synthesized, and simulated in VHDL optimizing gate utilization and cycle latency.
+                </div>
               </div>
-              <span class="foundation-arrow">GitHub &rarr;</span>
+              <span class="foundation-arrow" data-i18n="view_github">View on GitHub &rarr;</span>
             </a>
 
             <a
               class="foundation-item"
-              data-categories="autonomous"
+              data-categories="autonomous software"
               href="https://github.com/gabrielemartorano04/GabrieleMartorano_API_24-25"
               target="_blank"
               rel="noopener noreferrer"
             >
               <div>
-                <div class="foundation-title">C Algorithmic Optimization (Movhex)</div>
-                <div class="foundation-sub">Memory-bounded pathfinding and graph query optimization in C.</div>
+                <div class="foundation-meta">C · Algorithms</div>
+                <div class="foundation-title" data-i18n="f7_title">C Algorithmic Optimization (Movhex)</div>
+                <div class="foundation-sub" data-i18n="f7_desc">
+                  Memory-bounded hexagonal graph engine and shortest-path query optimizer engineered in C for high temporal and spatial efficiency.
+                </div>
               </div>
-              <span class="foundation-arrow">GitHub &rarr;</span>
+              <span class="foundation-arrow" data-i18n="view_github">View on GitHub &rarr;</span>
             </a>
           </div>
         </div>
@@ -475,24 +546,24 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">03 / Academic Path</span>
-            <h2 class="section-title">Education</h2>
+            <span class="section-kicker" data-i18n="edu_kicker">03 / Academic Path</span>
+            <h2 class="section-title" data-i18n="edu_title">Education</h2>
           </div>
         </div>
 
         <div class="timeline">
           <article class="edu-item">
             <div>
-              <div class="edu-period">Sep 2025 – Expected Dec 2027</div>
-              <div class="edu-grade">GPA: 25.78 / 30 (94.53/110)</div>
+              <div class="edu-period" data-i18n="edu1_period">Sep 2025 – Expected Dec 2027</div>
+              <div class="edu-grade" data-i18n="edu1_grade">GPA: 25.78 / 30</div>
             </div>
             <div>
-              <h3 class="edu-degree">MSc in Computer Science and Engineering</h3>
-              <div class="edu-school">Politecnico di Milano · Milan, Italy</div>
-              <p class="edu-desc">
+              <h3 class="edu-degree" data-i18n="edu1_degree">MSc in Computer Science and Engineering</h3>
+              <div class="edu-school" data-i18n="edu1_school">Politecnico di Milano · Milan, Italy</div>
+              <p class="edu-desc" data-i18n="edu1_desc">
                 Focused on Artificial Intelligence, Machine Learning, Computer Vision, Data Analysis, and Autonomous Systems (taught in English).
               </p>
-              <div class="edu-highlight">
+              <div class="edu-highlight" data-i18n-html="edu1_highlight">
                 <strong>Interdisciplinary Program in Smart Wearable Technologies</strong> (Politecnico di Milano &times; <strong>EssilorLuxottica</strong>): embedded directly within the standard MSc curriculum across Sensor Systems, Smart Wearables Design &amp; Prototyping, Wearable Systems Lab, and Analog &amp; Digital Holography, leading to the official graduation badge and Diploma Supplement.
                 <a
                   href="https://www.polimi.it/en/research/partnerships-with-companies-jrp/essilorluxottica/interdisciplinary-programme"
@@ -507,13 +578,13 @@
 
           <article class="edu-item">
             <div>
-              <div class="edu-period">Jan 2026 – Apr 2026</div>
+              <div class="edu-period" data-i18n="edu2_period">Jan 2026 – Apr 2026</div>
               <div class="edu-grade">GPA: 3.50 / 4.30</div>
             </div>
             <div>
-              <h3 class="edu-degree">International Exchange Program</h3>
-              <div class="edu-school">Ontario Tech University · Oshawa, Canada</div>
-              <p class="edu-desc">
+              <h3 class="edu-degree" data-i18n="edu2_degree">International Exchange Program</h3>
+              <div class="edu-school" data-i18n="edu2_school">Ontario Tech University · Oshawa, Canada</div>
+              <p class="edu-desc" data-i18n="edu2_desc">
                 Completed full-time international graduate semester focusing on Machine Learning, Computing Infrastructures, Computer Security, and Cloud Systems.
               </p>
             </div>
@@ -521,13 +592,13 @@
 
           <article class="edu-item">
             <div>
-              <div class="edu-period">Sep 2022 – Sep 2025</div>
-              <div class="edu-grade">Completed on schedule (3 yrs)</div>
+              <div class="edu-period" data-i18n="edu3_period">Sep 2022 – Sep 2025</div>
+              <div class="edu-grade" data-i18n="edu3_grade">91 / 110 · Completed in 3 yrs</div>
             </div>
             <div>
-              <h3 class="edu-degree">BSc in Computer Science and Engineering</h3>
-              <div class="edu-school">Politecnico di Milano · Milan, Italy</div>
-              <p class="edu-desc">
+              <h3 class="edu-degree" data-i18n="edu3_degree">BSc in Computer Science and Engineering</h3>
+              <div class="edu-school" data-i18n="edu3_school">Politecnico di Milano · Milan, Italy</div>
+              <p class="edu-desc" data-i18n="edu3_desc">
                 Core foundations in Control Systems, Industrial Automation, Electronics, Logic Networks, Algorithms, and Electromagnetism.
               </p>
             </div>
@@ -535,13 +606,13 @@
 
           <article class="edu-item">
             <div>
-              <div class="edu-period">Sep 2018 – Jul 2022</div>
-              <div class="edu-grade">Final Grade: 90 / 100</div>
+              <div class="edu-period" data-i18n="edu4_period">Sep 2018 – Jul 2022</div>
+              <div class="edu-grade" data-i18n="edu4_grade">Final Grade: 90 / 100</div>
             </div>
             <div>
-              <h3 class="edu-degree">Four-Year Scientific High School Diploma (Fast-Track)</h3>
-              <div class="edu-school">I.I.S. A. Zanelli · Reggio Emilia, Italy</div>
-              <p class="edu-desc">
+              <h3 class="edu-degree" data-i18n="edu4_degree">Four-Year Scientific High School Diploma (Fast-Track)</h3>
+              <div class="edu-school" data-i18n="edu4_school">I.I.S. A. Zanelli · Reggio Emilia, Italy</div>
+              <p class="edu-desc" data-i18n="edu4_desc">
                 Experimental 4-year accelerated scientific curriculum.
               </p>
             </div>
@@ -555,14 +626,14 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">04 / Toolkit &amp; Background</span>
-            <h2 class="section-title">Skills, Languages &amp; Beyond Engineering</h2>
+            <span class="section-kicker" data-i18n="skills_kicker">04 / Toolkit &amp; Background</span>
+            <h2 class="section-title" data-i18n="skills_title">Skills, Languages &amp; Beyond Engineering</h2>
           </div>
         </div>
 
         <div class="skills-grid">
           <div class="info-card">
-            <h3>AI, Data &amp; Simulation</h3>
+            <h3 data-i18n="skills_ai_title">AI, Data &amp; Simulation</h3>
             <div class="chip-list">
               <span class="chip">PyTorch</span>
               <span class="chip">Computer Vision</span>
@@ -578,10 +649,11 @@
           </div>
 
           <div class="info-card">
-            <h3>Hardware, Embedded &amp; Control</h3>
+            <h3 data-i18n="skills_hw_title">Hardware, Embedded &amp; Control</h3>
             <div class="chip-list">
               <span class="chip">Python</span>
               <span class="chip">C / C++</span>
+              <span class="chip">Java</span>
               <span class="chip">STM32F401RE</span>
               <span class="chip">STM32CubeMX / IDE</span>
               <span class="chip">CMake / Ninja</span>
@@ -595,12 +667,12 @@
           </div>
 
           <div class="info-card">
-            <h3>Languages</h3>
+            <h3 data-i18n="lang_title">Languages</h3>
             <ul class="info-list">
-              <li>
+              <li data-i18n-html="lang_it">
                 <strong>Italian:</strong> Native proficiency
               </li>
-              <li>
+              <li data-i18n-html="lang_en">
                 <strong>English:</strong> Full professional proficiency —
                 <a
                   href="https://drive.google.com/file/d/12eoXGi3eQXvhJdJo7zdqugZ_E_wYI5Ej/view?usp=sharing"
@@ -615,12 +687,12 @@
           </div>
 
           <div class="info-card">
-            <h3>Beyond Engineering</h3>
+            <h3 data-i18n="beyond_title">Beyond Engineering</h3>
             <ul class="info-list">
-              <li>
+              <li data-i18n-html="beyond_imun">
                 <strong>Italian Model United Nations (IMUN):</strong> Negotiated policy resolutions in English with 200+ delegates (Milan, 2020 &amp; 2022).
               </li>
-              <li>
+              <li data-i18n-html="beyond_sport">
                 <strong>Competitive Sports &amp; Motorsport:</strong> Former national-level competitive swimmer and volleyball player; strong passion for motorsport, vehicle dynamics, performance vehicles, and smart wearables.
               </li>
             </ul>
@@ -634,13 +706,13 @@
       <div class="container">
         <div class="contact-card">
           <div class="contact-copy">
-            <h2>Let’s Connect</h2>
-            <p>
+            <h2 data-i18n="contact_title">Let’s Connect</h2>
+            <p data-i18n="contact_desc">
               Open to internships and early-career opportunities starting in Milan or internationally (Switzerland, Europe, US) in Applied AI, Smart Wearables, Autonomous Systems, and Systems/Product Engineering.
             </p>
           </div>
           <div class="contact-actions">
-            <a class="btn btn-primary" href="mailto:gabrielemartorano04@gmail.com">
+            <a class="btn btn-primary" href="mailto:gabrielemartorano04@gmail.com" data-i18n="contact_email">
               Email Me
             </a>
             <a
@@ -664,6 +736,7 @@
               href="./Gabriele_Martorano_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
+              data-i18n="contact_cv"
             >
               CV (PDF)
             </a>
@@ -675,46 +748,344 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Gabriele Martorano · Milan, Italy</span>
-      <span>Hosted on GitHub Pages</span>
+      <span data-i18n="footer_left">&copy; 2026 Gabriele Martorano · Milan, Italy</span>
+      <span data-i18n="footer_right">Hosted on GitHub Pages</span>
     </div>
   </footer>
 
   <script>
     (function () {
-      // Theme toggle with localStorage persistence
-      var root = document.documentElement;
-      var toggleBtn = document.getElementById("theme-toggle");
-      var themeIcon = document.getElementById("theme-icon");
-      var themeLabel = document.getElementById("theme-label");
+      var TRANSLATIONS = {
+        en: {
+          page_title: "Gabriele Martorano — AI, Smart Wearables & Autonomous Systems",
+          nav_focus: "Focus",
+          nav_projects: "Projects",
+          nav_education: "Education",
+          nav_skills: "Skills",
+          nav_contact: "Contact",
+          hero_status: "Milan, Italy · Open to International Opportunities",
+          hero_headline:
+            'MSc Computer Science &amp; Engineering student at <strong>Politecnico di Milano</strong> — focusing on <strong>Applied AI</strong>, <strong>Computer Vision</strong>, <strong>Smart Wearables (EssilorLuxottica)</strong>, and <strong>Autonomous Systems</strong>.',
+          cta_cv: "Download CV (PDF)",
+          cta_email: "Email",
+          kpi_1_label: "Deep Learning CV Challenge",
+          kpi_2_label: "MSc GPA · Politecnico di Milano",
+          kpi_3_label: "Smart Wearables Program",
+          kpi_4_label: "Exchange · Ontario Tech (CA)",
+          focus_kicker: "01 / Engineering Direction",
+          focus_title: "Focus Areas",
+          focus_subtitle:
+            "Bridging machine learning, sensor hardware, and real-world system validation rather than pure software engineering.",
+          focus_1_title: "Applied AI & Computer Vision",
+          focus_1_desc:
+            "End-to-end PyTorch perception pipelines, domain-shift robustness, multi-agent coordination, and data-driven modeling validated with rigorous quantitative benchmarks.",
+          focus_2_title: "Smart Wearables & Edge Systems",
+          focus_2_desc:
+            "Interdisciplinary Politecnico di Milano × EssilorLuxottica track combining INT8 real-time AR holography models with event-driven STM32 sensor firmware.",
+          focus_3_title: "Autonomous Systems & Control",
+          focus_3_desc:
+            "Monocular ADAS perception (ACC/AEB) and longitudinal control validation across real driving datasets, 3D closed-loop physics, and MATLAB stability analysis.",
+          proj_kicker: "02 / Portfolio",
+          proj_title: "Projects",
+          proj_subtitle:
+            "Hands-on systems built across computer vision, autonomous driving control, optical AR holography, STM32 firmware, and distributed software.",
+          filter_all: "All",
+          filter_ai: "AI & Vision",
+          filter_wearables: "Wearables & Embedded",
+          filter_autonomous: "Autonomous & Systems",
+          filter_software: "Software & Verification",
+          p1_badge: "2nd / 176 Teams",
+          p1_title: "Deep Learning Galaxy Classification",
+          p1_desc:
+            "Engineered an end-to-end PyTorch/timm perception pipeline with DINOv2 outlier forensics, domain-shift training, Noisy Student self-training across 7 ConvNeXt/ViT backbones, 24-view TTA, and calibrated stacking.",
+          p2_badge: "Code Private · Pending Exam",
+          p2_title: "Autonomous Vehicles — Vision-Only ACC & AEB",
+          p2_desc:
+            "Designed a monocular perception and longitudinal control pipeline (YOLOv8n + BoT-SORT, pitch-compensated pinhole depth, 3-state ACC/AEB controller). Validated on nuScenes (70.1% vs 9.0% recall over IPM BEV, 0 false stops), MetaDrive 3D physics, and MATLAB stability analysis.",
+          p2_m1: "-84% Braking Depth Error",
+          p2_m3: "93° Phase Margin",
+          p2_note: "Repository private until exam defense",
+          p3_badge: "Real-Time Optical Sim",
+          p3_title: "Real-Time Neural Holography Simulator",
+          p3_desc:
+            "Benchmarked classical Gerchberg-Saxton optimization against a compact INT8-quantized neural computer-generated holography model (~53 KB for on-chip AR edge memory) with interactive live 3D optical refocusing.",
+          p3_m2: "Live 3D Refocusing",
+          p4_badge: "17 Projects · 11 Modules",
+          p4_title: "Embedded Sensor Systems Firmware (STM32)",
+          p4_desc:
+            "Built 17 event-driven firmware projects across 11 modules on STM32F401RE (STM32CubeMX, CMake/Ninja) implementing interrupt- and DMA-based sensor and actuator interfaces (ADC ping-pong DMA, PWM, UART, I2C LM75B/LIS2DE, SPI 74HC595, keypad, IR).",
+          p5_badge: "48h Hackathon",
+          p5_title: "MACH Hackathon — Multi-Agent Healthcare AI",
+          p5_desc:
+            "Co-architected and pitched a 5-agent healthcare coordination network (ASST Brera / Project NANDA) in 48 hours, featuring P1–P3 safety guardrails, PII stripping, 133 passing tests, and 2,176 cases/min burst throughput.",
+          p5_m1: "5-Agent Network",
+          p5_m2: "133 Tests",
+          p5_m3: "2,176 Cases/min",
+          more_title: "Additional Academic & Software Projects",
+          more_subtitle:
+            "Distributed Java systems, formal verification, ML modeling, cryptography, VHDL & C algorithms",
+          f1_title: "Galaxy Trucker — Distributed Multiplayer Game",
+          f1_desc:
+            "4-person Agile team project converting the board game into Java with client-server Socket & RMI networking, MVC architecture, CLI & GUI, and UML/JavaDoc.",
+          f2_title: "Telco Churn ML Predictor",
+          f2_desc:
+            "Predictive customer retention pipeline with feature engineering and hyperparameter tuning across CatBoost, Random Forest, and MLP.",
+          f3_title: "Mobility App Verification (Best Bike Paths)",
+          f3_desc:
+            "Formal system specification and static analysis in Alloy using predicate logic and Control Flow Graphs to prevent deadlocks and state inconsistencies.",
+          f4_title: "Full-Stack Music Playlist Web App",
+          f4_desc:
+            "Dual-architecture web platform built with Java Servlets, JDBC, Thymeleaf & MySQL alongside a Vanilla JS AJAX SPA with drag-and-drop reordering.",
+          f5_title: "Secure Purchase Order System",
+          f5_desc:
+            "Hybrid cryptographic application combining RSA-2048, AES-256-CBC, and SHA-256 digital signatures with replay-attack protection (Ontario Tech).",
+          f6_title: "Digital Hardware Architecture (VHDL)",
+          f6_desc:
+            "Custom digital logic circuits designed, synthesized, and simulated in VHDL optimizing gate utilization and cycle latency.",
+          f7_title: "C Algorithmic Optimization (Movhex)",
+          f7_desc:
+            "Memory-bounded hexagonal graph engine and shortest-path query optimizer engineered in C for high temporal and spatial efficiency.",
+          view_github: "View on GitHub →",
+          edu_kicker: "03 / Academic Path",
+          edu_title: "Education",
+          edu1_period: "Sep 2025 – Expected Dec 2027",
+          edu1_grade: "GPA: 25.78 / 30",
+          edu1_degree: "MSc in Computer Science and Engineering",
+          edu1_school: "Politecnico di Milano · Milan, Italy",
+          edu1_desc:
+            "Focused on Artificial Intelligence, Machine Learning, Computer Vision, Data Analysis, and Autonomous Systems (taught in English).",
+          edu1_highlight:
+            '<strong>Interdisciplinary Program in Smart Wearable Technologies</strong> (Politecnico di Milano &times; <strong>EssilorLuxottica</strong>): embedded directly within the standard MSc curriculum across Sensor Systems, Smart Wearables Design &amp; Prototyping, Wearable Systems Lab, and Analog &amp; Digital Holography, leading to the official graduation badge and Diploma Supplement. <a href="https://www.polimi.it/en/research/partnerships-with-companies-jrp/essilorluxottica/interdisciplinary-programme" target="_blank" rel="noopener noreferrer">Program details &rarr;</a>',
+          edu2_period: "Jan 2026 – Apr 2026",
+          edu2_degree: "International Exchange Program",
+          edu2_school: "Ontario Tech University · Oshawa, Canada",
+          edu2_desc:
+            "Completed full-time international graduate semester focusing on Machine Learning, Computing Infrastructures, Computer Security, and Cloud Systems.",
+          edu3_period: "Sep 2022 – Sep 2025",
+          edu3_grade: "91 / 110 · Completed in 3 yrs",
+          edu3_degree: "BSc in Computer Science and Engineering",
+          edu3_school: "Politecnico di Milano · Milan, Italy",
+          edu3_desc:
+            "Core foundations in Control Systems, Industrial Automation, Electronics, Logic Networks, Algorithms, and Electromagnetism.",
+          edu4_period: "Sep 2018 – Jul 2022",
+          edu4_grade: "Final Grade: 90 / 100",
+          edu4_degree: "Four-Year Scientific High School Diploma (Fast-Track)",
+          edu4_school: "I.I.S. A. Zanelli · Reggio Emilia, Italy",
+          edu4_desc: "Experimental 4-year accelerated scientific curriculum.",
+          skills_kicker: "04 / Toolkit & Background",
+          skills_title: "Skills, Languages & Beyond Engineering",
+          skills_ai_title: "AI, Data & Simulation",
+          skills_hw_title: "Hardware, Embedded & Control",
+          lang_title: "Languages",
+          lang_it: "<strong>Italian:</strong> Native proficiency",
+          lang_en:
+            '<strong>English:</strong> Full professional proficiency — <a href="https://drive.google.com/file/d/12eoXGi3eQXvhJdJo7zdqugZ_E_wYI5Ej/view?usp=sharing" target="_blank" rel="noopener noreferrer">TOEFL iBT 94/120 (Jul 2025)</a> · MSc taught in English · Exchange semester in Canada',
+          beyond_title: "Beyond Engineering",
+          beyond_imun:
+            "<strong>Italian Model United Nations (IMUN):</strong> Negotiated policy resolutions in English with 200+ delegates (Milan, 2020 &amp; 2022).",
+          beyond_sport:
+            "<strong>Competitive Sports &amp; Motorsport:</strong> Former national-level competitive swimmer and volleyball player; strong passion for motorsport, vehicle dynamics, performance vehicles, and smart wearables.",
+          contact_title: "Let’s Connect",
+          contact_desc:
+            "Open to internships and early-career opportunities starting in Milan or internationally (Switzerland, Europe, US) in Applied AI, Smart Wearables, Autonomous Systems, and Systems/Product Engineering.",
+          contact_email: "Email Me",
+          contact_cv: "CV (PDF)",
+          footer_left: "© 2026 Gabriele Martorano · Milan, Italy",
+          footer_right: "Hosted on GitHub Pages"
+        },
+        it: {
+          page_title: "Gabriele Martorano — AI, Smart Wearables & Sistemi Autonomi",
+          nav_focus: "Aree",
+          nav_projects: "Progetti",
+          nav_education: "Formazione",
+          nav_skills: "Competenze",
+          nav_contact: "Contatti",
+          hero_status: "Milano, Italia · Disponibile per opportunità internazionali",
+          hero_headline:
+            'Studente Magistrale in Computer Science &amp; Engineering al <strong>Politecnico di Milano</strong> — con focus su <strong>AI Applicata</strong>, <strong>Computer Vision</strong>, <strong>Smart Wearables (EssilorLuxottica)</strong> e <strong>Sistemi Autonomi</strong>.',
+          cta_cv: "Scarica CV (PDF)",
+          cta_email: "Email",
+          kpi_1_label: "Challenge Deep Learning CV",
+          kpi_2_label: "Media Magistrale · PoliMi",
+          kpi_3_label: "Programma Smart Wearables",
+          kpi_4_label: "Exchange · Ontario Tech (CA)",
+          focus_kicker: "01 / Direzione Ingegneristica",
+          focus_title: "Aree di Focus",
+          focus_subtitle:
+            "Unisco machine learning, sensoristica hardware e validazione di sistema sul campo, al di fuori dello sviluppo software tradizionale.",
+          focus_1_title: "AI Applicata & Computer Vision",
+          focus_1_desc:
+            "Pipeline di percezione end-to-end in PyTorch, robustezza al domain-shift, coordinamento multi-agente e modellazione data-driven validata su benchmark quantitativi.",
+          focus_2_title: "Smart Wearables & Sistemi Edge",
+          focus_2_desc:
+            "Percorso interdisciplinare Politecnico di Milano × EssilorLuxottica che integra modelli di olografia AR quantizzati INT8 in tempo reale e firmware su sensori STM32.",
+          focus_3_title: "Sistemi Autonomi & Controllo",
+          focus_3_desc:
+            "Percezione ADAS monoculare (ACC/AEB) e validazione del controllo longitudinale su dataset reali di guida, fisica 3D closed-loop e analisi di stabilità MATLAB.",
+          proj_kicker: "02 / Portfolio",
+          proj_title: "Progetti",
+          proj_subtitle:
+            "Sistemi sviluppati tra computer vision, controllo per guida autonoma, olografia ottica AR, firmware STM32 e architetture software distribuite.",
+          filter_all: "Tutti",
+          filter_ai: "AI & Vision",
+          filter_wearables: "Wearables & Embedded",
+          filter_autonomous: "Sistemi Autonomi",
+          filter_software: "Software & Verifica",
+          p1_badge: "2° / 176 Team",
+          p1_title: "Deep Learning Galaxy Classification",
+          p1_desc:
+            "Pipeline di computer vision end-to-end in PyTorch/timm con analisi outlier tramite DINOv2, training su domain-shift, self-training Noisy Student su 7 backbone ConvNeXt/ViT, 24-view TTA e stacking calibrato.",
+          p2_badge: "Codice Privato · Esame in corso",
+          p2_title: "Autonomous Vehicles — Vision-Only ACC & AEB",
+          p2_desc:
+            "Pipeline di percezione monoculare e controllo longitudinale (YOLOv8n + BoT-SORT, stima profondità compensata al beccheggio, controllore ACC/AEB a 3 stati). Validata su nuScenes (70,1% vs 9,0% recall rispetto a IPM BEV, 0 falsi arresti), MetaDrive 3D e MATLAB.",
+          p2_m1: "-84% Errore Distanza Frenata",
+          p2_m3: "93° Margine di Fase",
+          p2_note: "Repository privato fino alla discussione d'esame",
+          p3_badge: "Simulatore Ottico Real-Time",
+          p3_title: "Real-Time Neural Holography Simulator",
+          p3_desc:
+            "Confronto tra algoritmo iterativo classico Gerchberg-Saxton e modello neurale CGH quantizzato INT8 (~53 KB per memoria on-chip AR) con rifocalizzazione ottica 3D interattiva in tempo reale.",
+          p3_m2: "Rifocalizzazione 3D Live",
+          p4_badge: "17 Progetti · 11 Moduli",
+          p4_title: "Embedded Sensor Systems Firmware (STM32)",
+          p4_desc:
+            "Sviluppati 17 progetti firmware event-driven su 11 moduli su STM32F401RE (STM32CubeMX, CMake/Ninja) con interfacce sensori/attuatori basate su interrupt e DMA (ADC ping-pong DMA, PWM, UART, I2C LM75B/LIS2DE, SPI 74HC595, tastierino, IR).",
+          p5_badge: "Hackathon 48h",
+          p5_title: "MACH Hackathon — AI Multi-Agente Sanità",
+          p5_desc:
+            "Co-progettazione architetturale e pitch in 48 ore di una rete di coordinamento sanitario a 5 agenti (ASST Brera / Project NANDA), con guardrail di sicurezza P1–P3, rimozione PII, 133 test superati e 2.176 casi/min.",
+          p5_m1: "Rete a 5 Agenti",
+          p5_m2: "133 Test",
+          p5_m3: "2.176 Casi/min",
+          more_title: "Altri Progetti Accademici & Software",
+          more_subtitle:
+            "Sistemi distribuiti in Java, verifica formale, modelli ML, crittografia, VHDL e algoritmi in C",
+          f1_title: "Galaxy Trucker — Gioco Multiplayer Distribuito",
+          f1_desc:
+            "Progetto Agile in team da 4 persone: conversione digitale del gioco da tavolo in Java con rete client-server Socket & RMI, pattern MVC, CLI, GUI e documentazione UML/JavaDoc.",
+          f2_title: "Telco Churn ML Predictor",
+          f2_desc:
+            "Pipeline di machine learning per la predizione della customer retention con feature engineering e tuning su CatBoost, Random Forest e MLP.",
+          f3_title: "Verifica Formale App Mobilità (Best Bike Paths)",
+          f3_desc:
+            "Specifica formale e analisi statica in Alloy basate su logica dei predicati e Control Flow Graph per prevenire deadlock e inconsistenze di stato.",
+          f4_title: "Full-Stack Music Playlist Web App",
+          f4_desc:
+            "Piattaforma web multi-tier realizzata sia in Pure HTML (Java Servlets, JDBC, Thymeleaf, MySQL) sia come SPA RIA (Vanilla JS AJAX e drag-and-drop).",
+          f5_title: "Sistema Sicuro Ordini d'Acquisto (Crittografia)",
+          f5_desc:
+            "Applicazione crittografica ibrida in Python con RSA-2048, AES-256-CBC e firme digitali SHA-256 con protezione da replay attack (Ontario Tech).",
+          f6_title: "Architettura Hardware Digitale (VHDL)",
+          f6_desc:
+            "Progettazione, sintesi e simulazione di circuiti logici digitali in VHDL con ottimizzazione dell'uso di porte logiche e latenza di ciclo.",
+          f7_title: "Ottimizzazione Algoritmica in C (Movhex)",
+          f7_desc:
+            "Motore su griglia esagonale e pathfinding in C progettato per la massima efficienza temporale e spaziale.",
+          view_github: "Vedi su GitHub →",
+          edu_kicker: "03 / Percorso Accademico",
+          edu_title: "Formazione",
+          edu1_period: "Set 2025 – Prev. Dic 2027",
+          edu1_grade: "Media: 25,78 / 30",
+          edu1_degree: "Laurea Magistrale in Computer Science and Engineering",
+          edu1_school: "Politecnico di Milano · Milano, Italia",
+          edu1_desc:
+            "Percorso in inglese focalizzato su Intelligenza Artificiale, Machine Learning, Computer Vision, Data Analysis e Sistemi Autonomi.",
+          edu1_highlight:
+            '<strong>Programma Interdisciplinare in Smart Wearable Technologies</strong> (Politecnico di Milano &times; <strong>EssilorLuxottica</strong>): integrato nel piano di studi magistrale tra Sensor Systems, Smart Wearables Design &amp; Prototyping, Wearable Systems Lab e Analog &amp; Digital Holography, con rilascio del badge ufficiale e Diploma Supplement alla laurea. <a href="https://www.polimi.it/en/research/partnerships-with-companies-jrp/essilorluxottica/interdisciplinary-programme" target="_blank" rel="noopener noreferrer">Dettagli programma &rarr;</a>',
+          edu2_period: "Gen 2026 – Apr 2026",
+          edu2_degree: "Programma di Scambio Internazionale",
+          edu2_school: "Ontario Tech University · Oshawa, Canada",
+          edu2_desc:
+            "Semestre internazionale a tempo pieno su Machine Learning, Computing Infrastructures, Computer Security e Cloud Systems.",
+          edu3_period: "Set 2022 – Set 2025",
+          edu3_grade: "91 / 110 · Completata in 3 anni",
+          edu3_degree: "Laurea Triennale in Ingegneria Informatica",
+          edu3_school: "Politecnico di Milano · Milano, Italia",
+          edu3_desc:
+            "Basi solide in Controlli Automatici, Automazione Industriale, Elettronica, Reti Logiche, Algoritmi ed Elettromagnetismo.",
+          edu4_period: "Set 2018 – Lug 2022",
+          edu4_grade: "Voto Finale: 90 / 100",
+          edu4_degree: "Diploma di Liceo Scientifico Quadriennale",
+          edu4_school: "I.I.S. A. Zanelli · Reggio Emilia, Italia",
+          edu4_desc: "Percorso sperimentale accelerato di 4 anni ad indirizzo scientifico.",
+          skills_kicker: "04 / Competenze & Profilo",
+          skills_title: "Competenze, Lingue & Oltre l'Ingegneria",
+          skills_ai_title: "AI, Dati & Simulazione",
+          skills_hw_title: "Hardware, Embedded & Controllo",
+          lang_title: "Lingue",
+          lang_it: "<strong>Italiano:</strong> Madrelingua",
+          lang_en:
+            '<strong>Inglese:</strong> Ottima padronanza professionale — <a href="https://drive.google.com/file/d/12eoXGi3eQXvhJdJo7zdqugZ_E_wYI5Ej/view?usp=sharing" target="_blank" rel="noopener noreferrer">TOEFL iBT 94/120 (Lug 2025)</a> · Magistrale in inglese · Semestre in Canada',
+          beyond_title: "Oltre l'Ingegneria",
+          beyond_imun:
+            "<strong>Italian Model United Nations (IMUN):</strong> Negoziazione di risoluzioni in lingua inglese con oltre 200 delegati (Milano, 2020 e 2022).",
+          beyond_sport:
+            "<strong>Sport Agonistico & Motorsport:</strong> Ex nuotatore e pallavolista a livello nazionale; forte passione per motorsport, dinamica del veicolo, auto ad alte prestazioni e smart wearables.",
+          contact_title: "Contattami",
+          contact_desc:
+            "Disponibile per stage e opportunità early-career a partire da Milano o all'estero (Svizzera, Europa, USA) in Applied AI, Smart Wearables, Autonomous Systems e Systems/Product Engineering.",
+          contact_email: "Scrivimi una Email",
+          contact_cv: "CV (PDF)",
+          footer_left: "© 2026 Gabriele Martorano · Milano, Italia",
+          footer_right: "Ospitato su GitHub Pages"
+        }
+      };
 
-      function syncThemeUI(theme) {
-        if (!toggleBtn) return;
-        if (theme === "dark") {
-          themeIcon.textContent = "☀";
-          themeLabel.textContent = "Light";
-        } else {
-          themeIcon.textContent = "☾";
-          themeLabel.textContent = "Dark";
+      var htmlEl = document.documentElement;
+      var langBtns = document.querySelectorAll(".lang-btn");
+
+      function detectInitialLang() {
+        try {
+          var saved = localStorage.getItem("gm-lang");
+          if (saved === "it" || saved === "en") return saved;
+        } catch (e) {}
+        var browserLang =
+          (navigator.languages && navigator.languages[0]) ||
+          navigator.language ||
+          "en";
+        return String(browserLang).toLowerCase().indexOf("it") === 0 ? "it" : "en";
+      }
+
+      function applyLanguage(lang, persist) {
+        var dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
+        htmlEl.setAttribute("lang", lang);
+        document.title = dict.page_title;
+
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (dict[key] !== undefined) el.textContent = dict[key];
+        });
+
+        document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n-html");
+          if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+
+        langBtns.forEach(function (btn) {
+          var active = btn.getAttribute("data-lang") === lang;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+
+        if (persist) {
+          try {
+            localStorage.setItem("gm-lang", lang);
+          } catch (e) {}
         }
       }
 
-      syncThemeUI(root.getAttribute("data-theme") || "light");
+      applyLanguage(detectInitialLang(), false);
 
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function () {
-          var current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
-          var next = current === "dark" ? "light" : "dark";
-          root.setAttribute("data-theme", next);
-          syncThemeUI(next);
-          try {
-            localStorage.setItem("gm-theme", next);
-          } catch (e) {}
+      langBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLanguage(btn.getAttribute("data-lang"), true);
         });
-      }
+      });
 
       // Project domain filters
       var filterButtons = document.querySelectorAll(".filter-btn");
+      var projectsGrid = document.querySelector("[data-projects-grid]");
       var projectCards = document.querySelectorAll(".project-card");
       var foundationItems = document.querySelectorAll(".foundation-item");
       var foundationsWrap = document.querySelector("[data-foundations-wrap]");
@@ -727,11 +1098,17 @@
             other.classList.toggle("is-active", other === btn);
           });
 
+          var visibleFlagships = 0;
           projectCards.forEach(function (card) {
             var cats = (card.getAttribute("data-categories") || "").split(/\s+/);
             var visible = filter === "all" || cats.indexOf(filter) !== -1;
             card.classList.toggle("is-hidden", !visible);
+            if (visible) visibleFlagships += 1;
           });
+
+          if (projectsGrid) {
+            projectsGrid.classList.toggle("is-hidden", visibleFlagships === 0);
+          }
 
           var visibleFoundations = 0;
           foundationItems.forEach(function (item) {
@@ -743,6 +1120,10 @@
 
           if (foundationsWrap) {
             foundationsWrap.classList.toggle("is-hidden", visibleFoundations === 0);
+            foundationsWrap.classList.toggle(
+              "foundations-wrap--standalone",
+              visibleFlagships === 0
+            );
           }
         });
       });
