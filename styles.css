@@ -601,12 +601,13 @@ button {
 }
 
 .project-media--pcb {
-  background: #ffffff;
-  padding: 10px;
+  background: #eef1f6;
+  padding: 0;
 }
 
 .project-media--pcb img {
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
 }
 
 .project-media--galaxy {
@@ -614,7 +615,8 @@ button {
 }
 
 .project-media--galaxy img {
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center 49%;
 }
 
 .project-media svg {
@@ -1044,10 +1046,20 @@ button {
   .hero-bg-img {
     width: 100%;
     object-position: 58% 42%;
+    opacity: 0.34;
   }
 
   .hero-copy {
     max-width: 100%;
+  }
+
+  .kpi-card {
+    padding: 14px;
+  }
+
+  .kpi-value {
+    font-size: clamp(16px, 4.3vw, 20px);
+    overflow-wrap: break-word;
   }
 
   .section {
