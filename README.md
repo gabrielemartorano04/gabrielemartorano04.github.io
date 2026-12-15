@@ -1,33 +1,52 @@
-# Gabriele Martorano — Engineering Portfolio
+# 🌐 Gabriele Martorano — Engineering Portfolio
 
-[![Live Site](https://img.shields.io/badge/Live_Site-gabrielemartorano04.github.io-d95d16?style=flat-square)](https://gabrielemartorano04.github.io/)
-[![Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20JavaScript-111318?style=flat-square)](#)
-[![Hosting](https://img.shields.io/badge/Hosting-GitHub_Pages-262a34?style=flat-square)](#)
-[![Locale](https://img.shields.io/badge/Language-EN%20%7C%20IT_Auto-3f4654?style=flat-square)](#)
+Personal engineering portfolio hosted on GitHub Pages, showcasing academic work and engineering projects across **Applied AI & Computer Vision**, **Smart Wearables** (Politecnico di Milano × EssilorLuxottica), and **Autonomous Systems / Embedded Control**.
 
-> **Role:** Personal Engineering Portfolio · **Author:** [Gabriele Martorano](https://github.com/gabrielemartorano04) · **Live Site:** [gabrielemartorano04.github.io](https://gabrielemartorano04.github.io/)
-
-## Overview
-
-Personal engineering portfolio hosted on GitHub Pages at **[gabrielemartorano04.github.io](https://gabrielemartorano04.github.io/)**, highlighting academic background and engineering projects across **Applied AI & Computer Vision**, **Smart Wearables** (Politecnico di Milano × EssilorLuxottica), and **Autonomous Systems / Embedded Control**.
-
-## Features
-
-- **Automatic Bilingual Localization (EN / IT):** Detects browser locale and includes a manual language switcher.
-- **System-Adaptive Appearance:** Respects system light/dark theme preferences.
-- **Interactive Project Filtering & CV Access:** Categorized project showcase with custom visuals and direct CV download.
-
-## Contacts
-
-- **Portfolio:** [gabrielemartorano04.github.io](https://gabrielemartorano04.github.io/)
-- **LinkedIn:** [linkedin.com/in/gabrielemartorano](https://www.linkedin.com/in/gabrielemartorano/)
-- **GitHub:** [github.com/gabrielemartorano04](https://github.com/gabrielemartorano04)
-- **Email:** [gabrielemartorano04@gmail.com](mailto:gabrielemartorano04@gmail.com)
+* **Live Site:** [gabrielemartorano04.github.io](https://gabrielemartorano04.github.io/)
+* **Author:** [Gabriele Martorano](https://github.com/gabrielemartorano04)
 
 ---
 
-<p align="center">
-  Featured in <a href="https://gabrielemartorano04.github.io/"><strong>Gabriele Martorano's Engineering Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/gabrielemartorano/">LinkedIn</a> ·
-  <a href="https://github.com/gabrielemartorano04">GitHub</a>
-</p>
+## 🎯 Project Overview
+
+A lightweight, static portfolio designed for recruiters and engineering teams to explore selected projects, academic milestones, and downloadable resumes in one place:
+
+* **Automatic Bilingual Localization (EN / IT):** Automatically detects browser language (defaulting to English for non-Italian locales) with a manual toggle.
+* **System-Adaptive Appearance:** Matches the visitor's system light/dark mode preference automatically.
+* **Interactive Project Filtering:** Filterable project showcase with custom visuals, key metrics, direct repository links, and PDF CV download.
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, Vanilla JavaScript |
+| **Hosting** | GitHub Pages |
+| **Theming** | Native CSS (`prefers-color-scheme`) |
+| **Localization** | Client-side EN / IT auto-detection + switcher |
+
+---
+
+## 📂 Repository Structure
+
+```text
+gabrielemartorano04.github.io/
+├── index.html                  # Main portfolio markup, bilingual copy & filtering logic
+├── styles.css                  # Responsive layout & automatic light/dark theme styling
+├── Gabriele_Martorano_CV.pdf   # Downloadable general engineering CV
+├── hero-photo.jpg              # Hero section background portrait
+├── og-preview.jpg              # OpenGraph social preview banner
+├── an2dl-banner.jpg            # AN2DL Galaxy Classification project visual
+├── mach-banner.jpg             # MACH Multi-Agent Healthcare AI project visual
+├── stm32-board.jpg             # STM32 Sensor Systems expansion board visual
+├── galaxy-trucker.jpg          # Galaxy Trucker distributed game visual
+└── README.md                   # Repository documentation
+```
+
+---
+
+## 📬 Contacts
+
+* **LinkedIn:** [linkedin.com/in/gabrielemartorano](https://www.linkedin.com/in/gabrielemartorano/)
+* **Email:** [gabrielemartorano04@gmail.com](mailto:gabrielemartorano04@gmail.com)
