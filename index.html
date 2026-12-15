@@ -40,64 +40,59 @@
   </header>
 
   <main id="top">
-    <!-- Hero -->
+    <!-- Hero with full-bleed dissolving background -->
     <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img class="hero-bg-img" src="./hero-photo.jpg" alt="" />
+      </div>
+
       <div class="container">
-        <div class="hero-top">
-          <div class="hero-copy">
-            <div class="status-pill">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span data-i18n="hero_status">Milan, Italy · Open to International Opportunities</span>
-            </div>
-
-            <h1 class="hero-title">Gabriele Martorano</h1>
-
-            <p class="hero-headline" data-i18n-html="hero_headline">
-              MSc Computer Science &amp; Engineering student at
-              <strong>Politecnico di Milano</strong> — focusing on
-              <strong>Applied AI</strong>, <strong>Computer Vision</strong>,
-              <strong>Smart Wearables (EssilorLuxottica)</strong>, and
-              <strong>Autonomous Systems</strong>.
-            </p>
-
-            <div class="hero-actions">
-              <a
-                class="btn btn-primary"
-                href="./Gabriele_Martorano_CV.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="cta_cv"
-              >
-                Download CV (PDF)
-              </a>
-              <a
-                class="btn"
-                href="https://www.linkedin.com/in/gabrielemartorano/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                LinkedIn
-              </a>
-              <a
-                class="btn"
-                href="https://github.com/gabrielemartorano04"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub
-              </a>
-              <a class="btn" href="mailto:gabrielemartorano04@gmail.com" data-i18n="cta_email">
-                Email
-              </a>
-            </div>
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_status">Milan, Italy · Open to International Opportunities</span>
           </div>
 
-          <figure class="hero-photo-frame">
-            <img
-              src="./hero-photo.jpg"
-              alt="Gabriele Martorano at Politecnico di Milano"
-            />
-          </figure>
+          <h1 class="hero-title">Gabriele Martorano</h1>
+
+          <p class="hero-headline" data-i18n-html="hero_headline">
+            MSc Computer Science &amp; Engineering student at
+            <strong>Politecnico di Milano</strong> — focusing on
+            <strong>Applied AI</strong>, <strong>Computer Vision</strong>,
+            <strong>Smart Wearables (EssilorLuxottica)</strong>, and
+            <strong>Autonomous Systems</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="./Gabriele_Martorano_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="cta_cv"
+            >
+              Download CV (PDF)
+            </a>
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/gabrielemartorano/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+            <a
+              class="btn"
+              href="https://github.com/gabrielemartorano04"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a class="btn" href="mailto:gabrielemartorano04@gmail.com" data-i18n="cta_email">
+              Email
+            </a>
+          </div>
         </div>
 
         <div class="kpi-grid" aria-label="Key academic and engineering highlights">
@@ -122,7 +117,7 @@
     </section>
 
     <!-- Focus Areas -->
-    <section id="focus" class="section">
+    <section id="focus" class="section section--after-hero">
       <div class="container">
         <div class="section-header">
           <div>
@@ -162,7 +157,7 @@
       </div>
     </section>
 
-    <!-- Selected Projects -->
+    <!-- Projects -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header">
@@ -184,8 +179,8 @@
         </div>
 
         <div class="projects-grid" data-projects-grid>
-          <!-- Project 1: AN2DL -->
-          <article class="project-card" data-categories="ai">
+          <!-- Flagship 1: AN2DL -->
+          <article class="project-card" data-tier="flagship" data-categories="ai">
             <div class="project-media">
               <img
                 src="./an2dl-banner.jpg"
@@ -221,12 +216,12 @@
             </div>
           </article>
 
-          <!-- Project 2: Autonomous Vehicles -->
-          <article class="project-card" data-categories="autonomous ai">
+          <!-- Flagship 2: Autonomous Vehicles -->
+          <article class="project-card" data-tier="flagship" data-categories="autonomous ai">
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
-                <g stroke="currentColor" stroke-opacity="0.12" stroke-width="1">
+                <g stroke="currentColor" stroke-opacity="0.1" stroke-width="1">
                   <line x1="0" y1="72" x2="640" y2="72" />
                   <line x1="0" y1="144" x2="640" y2="144" />
                   <line x1="0" y1="216" x2="640" y2="216" />
@@ -236,18 +231,20 @@
                   <line x1="384" y1="0" x2="384" y2="360" />
                   <line x1="512" y1="0" x2="512" y2="360" />
                 </g>
-                <rect x="76" y="214" width="96" height="44" rx="8" stroke="currentColor" stroke-width="2" />
-                <rect x="444" y="214" width="96" height="44" rx="8" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4" />
-                <polygon points="172,226 444,174 444,274 172,246" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
-                <line x1="172" y1="236" x2="444" y2="236" stroke="#0066cc" stroke-width="2" stroke-dasharray="5 5" />
-                <circle cx="172" cy="236" r="4" fill="#0066cc" />
-                <circle cx="444" cy="236" r="4" fill="#0066cc" />
-                <rect x="76" y="64" width="220" height="72" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.18" />
-                <text x="96" y="94" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600">LONGITUDINAL ADAS</text>
-                <text x="96" y="118" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">-84% Depth Error · 93° Margin</text>
-                <rect x="344" y="64" width="196" height="72" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.18" />
-                <text x="364" y="94" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600">CLOSED-LOOP 3D</text>
-                <text x="364" y="118" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">10/10 MetaDrive · nuScenes</text>
+                <rect x="48" y="48" width="256" height="74" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.18" />
+                <text x="176" y="75" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">LONGITUDINAL ADAS</text>
+                <text x="176" y="99" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">-84% Depth Error · 93° Margin</text>
+                <rect x="336" y="48" width="256" height="74" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.18" />
+                <text x="464" y="75" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">CLOSED-LOOP 3D</text>
+                <text x="464" y="99" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">10/10 MetaDrive · nuScenes</text>
+                <rect x="76" y="210" width="96" height="46" rx="8" stroke="currentColor" stroke-width="2" />
+                <text x="124" y="233" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600">EGO</text>
+                <rect x="444" y="210" width="96" height="46" rx="8" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4" />
+                <text x="492" y="233" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600">LEAD</text>
+                <polygon points="172,223 444,174 444,274 172,243" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
+                <line x1="172" y1="233" x2="444" y2="233" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="5 5" />
+                <circle cx="172" cy="233" r="4.5" fill="var(--accent)" />
+                <circle cx="444" cy="233" r="4.5" fill="var(--accent)" />
               </svg>
             </div>
             <div class="project-body">
@@ -270,23 +267,23 @@
             </div>
           </article>
 
-          <!-- Project 3: Neural Holography -->
-          <article class="project-card" data-categories="wearables ai">
+          <!-- Flagship 3: Neural Holography -->
+          <article class="project-card" data-tier="flagship" data-categories="wearables ai">
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
-                <circle cx="200" cy="180" r="110" stroke="currentColor" stroke-opacity="0.14" stroke-width="1.5" />
-                <circle cx="200" cy="180" r="80" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
-                <circle cx="200" cy="180" r="50" stroke="#0066cc" stroke-opacity="0.55" stroke-width="1.75" />
-                <circle cx="200" cy="180" r="20" stroke="#0066cc" stroke-width="2" />
-                <line x1="200" y1="130" x2="450" y2="108" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
-                <line x1="200" y1="180" x2="450" y2="180" stroke="#0066cc" stroke-width="2" />
-                <line x1="200" y1="230" x2="450" y2="252" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
-                <rect x="450" y="92" width="120" height="176" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
-                <text x="468" y="132" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">INT8 CGH</text>
-                <text x="468" y="160" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">~53 KB Model</text>
-                <text x="468" y="196" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">3D Refocus</text>
-                <text x="468" y="232" fill="#0066cc" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">AR Edge</text>
+                <circle cx="188" cy="180" r="112" stroke="currentColor" stroke-opacity="0.14" stroke-width="1.5" />
+                <circle cx="188" cy="180" r="82" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+                <circle cx="188" cy="180" r="52" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="1.75" />
+                <circle cx="188" cy="180" r="22" stroke="var(--accent)" stroke-width="2.2" />
+                <line x1="188" y1="128" x2="408" y2="108" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
+                <line x1="188" y1="180" x2="408" y2="180" stroke="var(--accent)" stroke-width="2.2" />
+                <line x1="188" y1="232" x2="408" y2="252" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
+                <rect x="408" y="80" width="184" height="200" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.2" />
+                <text x="500" y="124" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600">INT8 CGH</text>
+                <text x="500" y="158" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">~53 KB Model</text>
+                <text x="500" y="192" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">3D Refocusing</text>
+                <text x="500" y="232" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">AR Edge Memory</text>
               </svg>
             </div>
             <div class="project-body">
@@ -317,32 +314,32 @@
             </div>
           </article>
 
-          <!-- Project 4: Embedded Sensor Systems -->
-          <article class="project-card" data-categories="wearables autonomous">
+          <!-- Flagship 4: Embedded Sensor Systems -->
+          <article class="project-card" data-tier="flagship" data-categories="wearables autonomous">
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
-                <rect x="240" y="106" width="160" height="148" rx="14" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="2" />
-                <text x="272" y="172" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="600">STM32F401RE</text>
-                <text x="276" y="198" fill="#0066cc" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">IRQ &amp; DMA Core</text>
-                <line x1="156" y1="136" x2="240" y2="136" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
-                <line x1="156" y1="180" x2="240" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
-                <line x1="156" y1="224" x2="240" y2="224" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
-                <rect x="76" y="120" width="80" height="32" rx="6" stroke="currentColor" stroke-opacity="0.28" />
-                <text x="96" y="140" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">I2C LM75B</text>
-                <rect x="76" y="164" width="80" height="32" rx="6" stroke="currentColor" stroke-opacity="0.28" />
-                <text x="95" y="184" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">I2C LIS2DE</text>
-                <rect x="76" y="208" width="80" height="32" rx="6" stroke="currentColor" stroke-opacity="0.28" />
-                <text x="97" y="228" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">ADC / PWM</text>
-                <line x1="400" y1="136" x2="484" y2="136" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
-                <line x1="400" y1="180" x2="484" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
-                <line x1="400" y1="224" x2="484" y2="224" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
-                <rect x="484" y="120" width="80" height="32" rx="6" stroke="currentColor" stroke-opacity="0.28" />
-                <text x="510" y="140" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">UART</text>
-                <rect x="484" y="164" width="80" height="32" rx="6" stroke="currentColor" stroke-opacity="0.28" />
-                <text x="514" y="184" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">SPI</text>
-                <rect x="484" y="208" width="80" height="32" rx="6" stroke="currentColor" stroke-opacity="0.28" />
-                <text x="498" y="228" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">IR / Keypad</text>
+                <rect x="218" y="102" width="204" height="156" rx="14" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="2" />
+                <text x="320" y="168" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="600">STM32F401RE</text>
+                <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">IRQ &amp; DMA Core</text>
+                <line x1="172" y1="130" x2="218" y2="130" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <line x1="172" y1="180" x2="218" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <line x1="172" y1="230" x2="218" y2="230" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <rect x="36" y="112" width="136" height="36" rx="7" fill="currentColor" fill-opacity="0.03" stroke="currentColor" stroke-opacity="0.28" />
+                <text x="104" y="130" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">I2C LM75B</text>
+                <rect x="36" y="162" width="136" height="36" rx="7" fill="currentColor" fill-opacity="0.03" stroke="currentColor" stroke-opacity="0.28" />
+                <text x="104" y="180" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">I2C LIS2DE</text>
+                <rect x="36" y="212" width="136" height="36" rx="7" fill="currentColor" fill-opacity="0.03" stroke="currentColor" stroke-opacity="0.28" />
+                <text x="104" y="230" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">ADC / PWM</text>
+                <line x1="422" y1="130" x2="468" y2="130" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <line x1="422" y1="180" x2="468" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <line x1="422" y1="230" x2="468" y2="230" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <rect x="468" y="112" width="136" height="36" rx="7" fill="currentColor" fill-opacity="0.03" stroke="currentColor" stroke-opacity="0.28" />
+                <text x="536" y="130" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">UART DMA</text>
+                <rect x="468" y="162" width="136" height="36" rx="7" fill="currentColor" fill-opacity="0.03" stroke="currentColor" stroke-opacity="0.28" />
+                <text x="536" y="180" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">SPI 74HC595</text>
+                <rect x="468" y="212" width="136" height="36" rx="7" fill="currentColor" fill-opacity="0.03" stroke="currentColor" stroke-opacity="0.28" />
+                <text x="536" y="230" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">IR / Keypad</text>
               </svg>
             </div>
             <div class="project-body">
@@ -373,8 +370,8 @@
             </div>
           </article>
 
-          <!-- Project 5: MACH Hackathon -->
-          <article class="project-card" data-categories="ai">
+          <!-- Flagship 5: MACH Hackathon -->
+          <article class="project-card" data-tier="flagship" data-categories="ai">
             <div class="project-media">
               <img
                 src="./mach-banner.jpg"
@@ -409,9 +406,337 @@
               </div>
             </div>
           </article>
+
+          <!-- Extended 1: Galaxy Trucker (hidden in "All", promoted to full card in specific category filter) -->
+          <article class="project-card is-hidden" data-tier="extended" data-categories="software">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
+                <rect x="44" y="122" width="160" height="116" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="124" y="168" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">CLIENT NODES</text>
+                <text x="124" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">CLI &amp; GUI View</text>
+                <line x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="244" y="110" width="152" height="140" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
+                <text x="320" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600">SOCKET &amp; RMI</text>
+                <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">Multiplayer Hub</text>
+                <line x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="436" y="122" width="160" height="116" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="516" y="168" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">MVC ENGINE</text>
+                <text x="516" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">OOP Game Logic</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-tag">Java · Socket &amp; RMI · MVC</span>
+                <span class="project-badge" data-i18n="e1_badge">4-Person Agile Team</span>
+              </div>
+              <h3 class="project-title" data-i18n="f1_title">Galaxy Trucker — Distributed Multiplayer Game</h3>
+              <p class="project-desc" data-i18n="e1_desc">
+                Co-engineered a 4-month Agile team project converting the "Galaxy Trucker" board game into a distributed multiplayer Java application with Socket &amp; RMI networking, MVC architecture, CLI &amp; Swing/JavaFX GUI, and UML/JavaDoc.
+              </p>
+              <div class="metric-pills">
+                <span class="metric-pill">Java · MVC</span>
+                <span class="metric-pill">Socket &amp; RMI</span>
+                <span class="metric-pill">CLI &amp; GUI</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/gabrielemartorano04/ing-sw-2025-Lorusso-Manzoni-Martorano-Morciano"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="view_github"
+                >
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Extended 2: Telco Churn ML -->
+          <article class="project-card is-hidden" data-tier="extended" data-categories="ai">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
+                <rect x="64" y="80" width="168" height="48" rx="8" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="148" y="104" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">CatBoost</text>
+                <rect x="64" y="156" width="168" height="48" rx="8" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="148" y="180" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">Random Forest</text>
+                <rect x="64" y="232" width="168" height="48" rx="8" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="148" y="256" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">Neural MLP</text>
+                <line x1="232" y1="104" x2="360" y2="165" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.6" />
+                <line x1="232" y1="180" x2="360" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line x1="232" y1="256" x2="360" y2="195" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.6" />
+                <rect x="360" y="104" width="216" height="152" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="468" y="154" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">CHURN PIPELINE</text>
+                <text x="468" y="182" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Feature Tuning</text>
+                <text x="468" y="212" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">Telco Retention</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-tag">Machine Learning · Python</span>
+                <span class="project-badge">Ontario Tech</span>
+              </div>
+              <h3 class="project-title" data-i18n="f2_title">Telco Churn ML Predictor</h3>
+              <p class="project-desc" data-i18n="f2_desc">
+                Predictive customer retention pipeline with feature engineering and hyperparameter tuning across CatBoost, Random Forest, and MLP.
+              </p>
+              <div class="metric-pills">
+                <span class="metric-pill">CatBoost</span>
+                <span class="metric-pill">Random Forest</span>
+                <span class="metric-pill">MLP</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/gabrielemartorano04/GabrieleMartorano_MachineLearning_25-26"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="view_github"
+                >
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Extended 3: Mobility App Formal Verification -->
+          <article class="project-card is-hidden" data-tier="extended" data-categories="autonomous software">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
+                <rect x="48" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="126" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">ALLOY SPEC</text>
+                <text x="126" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">System Model</text>
+                <line x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="244" y="114" width="152" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="320" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">LOGIC CHECK</text>
+                <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Predicate CFG</text>
+                <line x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="436" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
+                <text x="514" y="166" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">VERIFIED</text>
+                <text x="514" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Deadlock-Free</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-tag">Alloy · Formal Methods</span>
+                <span class="project-badge" data-i18n="e3_badge">Static Analysis</span>
+              </div>
+              <h3 class="project-title" data-i18n="f3_title">Mobility App Verification (Best Bike Paths)</h3>
+              <p class="project-desc" data-i18n="f3_desc">
+                Formal system specification and static analysis in Alloy using predicate logic and Control Flow Graphs to prevent deadlocks and state inconsistencies.
+              </p>
+              <div class="metric-pills">
+                <span class="metric-pill">Alloy</span>
+                <span class="metric-pill">Predicate Logic</span>
+                <span class="metric-pill">Control Flow Graph</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/gabrielemartorano04/LorussoMartorano"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="view_github"
+                >
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Extended 4: Full-Stack Music Playlist Web App -->
+          <article class="project-card is-hidden" data-tier="extended" data-categories="software">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
+                <rect x="52" y="88" width="168" height="78" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="136" y="120" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">PURE HTML UI</text>
+                <text x="136" y="144" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">Thymeleaf SSR</text>
+                <rect x="52" y="194" width="168" height="78" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="136" y="226" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">RIA JS SPA</text>
+                <text x="136" y="250" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">AJAX · Drag &amp; Drop</text>
+                <line x1="220" y1="127" x2="262" y2="170" stroke="var(--accent)" stroke-width="1.8" />
+                <line x1="220" y1="233" x2="262" y2="190" stroke="var(--accent)" stroke-width="1.8" />
+                <rect x="262" y="114" width="146" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
+                <text x="335" y="168" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">JAVA EE</text>
+                <text x="335" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600">Servlets &amp; JDBC</text>
+                <line x1="408" y1="180" x2="444" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <rect x="444" y="122" width="144" height="116" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="516" y="168" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">MySQL</text>
+                <text x="516" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">Relational DB</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-tag">Java EE · MySQL · JS</span>
+                <span class="project-badge" data-i18n="e4_badge">Dual Architecture</span>
+              </div>
+              <h3 class="project-title" data-i18n="f4_title">Full-Stack Music Playlist Web App</h3>
+              <p class="project-desc" data-i18n="f4_desc">
+                Dual-architecture web platform built with Java Servlets, JDBC, Thymeleaf &amp; MySQL alongside a Vanilla JS AJAX SPA with drag-and-drop reordering.
+              </p>
+              <div class="metric-pills">
+                <span class="metric-pill">Java Servlets</span>
+                <span class="metric-pill">JDBC / MySQL</span>
+                <span class="metric-pill">Vanilla JS AJAX</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/gabrielemartorano04/project_TIW"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="view_github"
+                >
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Extended 5: Secure Purchase Order System -->
+          <article class="project-card is-hidden" data-tier="extended" data-categories="software">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
+                <rect x="48" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="126" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">RSA-2048</text>
+                <text x="126" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Key Exchange</text>
+                <line x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="244" y="114" width="152" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
+                <text x="320" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">AES-256-CBC</text>
+                <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">Hybrid Cipher</text>
+                <line x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="436" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="514" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">SHA-256</text>
+                <text x="514" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Anti-Replay</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-tag">Python · Applied Crypto</span>
+                <span class="project-badge">Ontario Tech</span>
+              </div>
+              <h3 class="project-title" data-i18n="f5_title">Secure Purchase Order System</h3>
+              <p class="project-desc" data-i18n="f5_desc">
+                Hybrid cryptographic application combining RSA-2048, AES-256-CBC, and SHA-256 digital signatures with replay-attack protection (Ontario Tech).
+              </p>
+              <div class="metric-pills">
+                <span class="metric-pill">RSA-2048</span>
+                <span class="metric-pill">AES-256-CBC</span>
+                <span class="metric-pill">SHA-256</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/gabrielemartorano04/GabrieleMartorano_ComputerSecurity_25-26"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="view_github"
+                >
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Extended 6: VHDL Digital Hardware -->
+          <article class="project-card is-hidden" data-tier="extended" data-categories="wearables autonomous">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
+                <rect x="48" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="126" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">VHDL RTL</text>
+                <text x="126" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Custom Logic</text>
+                <line x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="244" y="114" width="152" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
+                <text x="320" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">SYNTHESIS</text>
+                <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">Gate Opt.</text>
+                <line x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <rect x="436" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
+                <text x="514" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">WAVEFORM</text>
+                <text x="514" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Cycle Latency</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-tag">VHDL · Digital Logic</span>
+                <span class="project-badge" data-i18n="e6_badge">Hardware Design</span>
+              </div>
+              <h3 class="project-title" data-i18n="f6_title">Digital Hardware Architecture (VHDL)</h3>
+              <p class="project-desc" data-i18n="f6_desc">
+                Custom digital logic circuits designed, synthesized, and simulated in VHDL optimizing gate utilization and cycle latency.
+              </p>
+              <div class="metric-pills">
+                <span class="metric-pill">VHDL</span>
+                <span class="metric-pill">Logic Synthesis</span>
+                <span class="metric-pill">Timing Sim</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/gabrielemartorano04/MartoranoLorusso_RL_24-25"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="view_github"
+                >
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Extended 7: C Algorithmic Optimization (Movhex) -->
+          <article class="project-card is-hidden" data-tier="extended" data-categories="autonomous software">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
+                <!-- Hexagonal cells schematic -->
+                <polygon points="150,120 190,143 190,189 150,212 110,189 110,143" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.8" />
+                <polygon points="230,120 270,143 270,189 230,212 190,189 190,143" stroke="var(--accent)" stroke-width="2" fill="var(--accent)" fill-opacity="0.08" />
+                <polygon points="310,120 350,143 350,189 310,212 270,189 270,143" stroke="var(--accent)" stroke-width="2" fill="var(--accent)" fill-opacity="0.08" />
+                <polyline points="150,166 230,166 310,166" stroke="var(--accent)" stroke-width="2.4" />
+                <circle cx="150" cy="166" r="4.5" fill="var(--accent)" />
+                <circle cx="310" cy="166" r="4.5" fill="var(--accent)" />
+                <rect x="404" y="106" width="184" height="148" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.2" />
+                <text x="496" y="156" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">MOVHEX C ENGINE</text>
+                <text x="496" y="184" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Shortest-Path Graph</text>
+                <text x="496" y="214" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">Memory-Bounded</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-tag">C · Graph Algorithms</span>
+                <span class="project-badge" data-i18n="e7_badge">Time &amp; Memory Opt.</span>
+              </div>
+              <h3 class="project-title" data-i18n="f7_title">C Algorithmic Optimization (Movhex)</h3>
+              <p class="project-desc" data-i18n="f7_desc">
+                Memory-bounded hexagonal graph engine and shortest-path query optimizer engineered in C for high temporal and spatial efficiency.
+              </p>
+              <div class="metric-pills">
+                <span class="metric-pill">ANSI C</span>
+                <span class="metric-pill">Graph Pathfinding</span>
+                <span class="metric-pill">Low Latency</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/gabrielemartorano04/GabrieleMartorano_API_24-25"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="view_github"
+                >
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <!-- Additional Academic & Software Projects (7 items from LinkedIn/GitHub, excluding Cloud/Kubernetes) -->
+        <!-- Additional Academic & Software Projects Compact Summary (shown ONLY in "All" mode) -->
         <div class="foundations-wrap" data-foundations-wrap>
           <div class="foundations-header">
             <h3 data-i18n="more_title">Additional Academic &amp; Software Projects</h3>
@@ -420,7 +745,6 @@
           <div class="foundations-grid">
             <a
               class="foundation-item"
-              data-categories="software"
               href="https://github.com/gabrielemartorano04/ing-sw-2025-Lorusso-Manzoni-Martorano-Morciano"
               target="_blank"
               rel="noopener noreferrer"
@@ -437,7 +761,6 @@
 
             <a
               class="foundation-item"
-              data-categories="ai"
               href="https://github.com/gabrielemartorano04/GabrieleMartorano_MachineLearning_25-26"
               target="_blank"
               rel="noopener noreferrer"
@@ -454,7 +777,6 @@
 
             <a
               class="foundation-item"
-              data-categories="autonomous software"
               href="https://github.com/gabrielemartorano04/LorussoMartorano"
               target="_blank"
               rel="noopener noreferrer"
@@ -471,7 +793,6 @@
 
             <a
               class="foundation-item"
-              data-categories="software"
               href="https://github.com/gabrielemartorano04/project_TIW"
               target="_blank"
               rel="noopener noreferrer"
@@ -488,7 +809,6 @@
 
             <a
               class="foundation-item"
-              data-categories="software"
               href="https://github.com/gabrielemartorano04/GabrieleMartorano_ComputerSecurity_25-26"
               target="_blank"
               rel="noopener noreferrer"
@@ -505,7 +825,6 @@
 
             <a
               class="foundation-item"
-              data-categories="wearables autonomous"
               href="https://github.com/gabrielemartorano04/MartoranoLorusso_RL_24-25"
               target="_blank"
               rel="noopener noreferrer"
@@ -522,7 +841,6 @@
 
             <a
               class="foundation-item"
-              data-categories="autonomous software"
               href="https://github.com/gabrielemartorano04/GabrieleMartorano_API_24-25"
               target="_blank"
               rel="noopener noreferrer"
@@ -821,6 +1139,13 @@
           p5_m1: "5-Agent Network",
           p5_m2: "133 Tests",
           p5_m3: "2,176 Cases/min",
+          e1_badge: "4-Person Agile Team",
+          e1_desc:
+            'Co-engineered a 4-month Agile team project converting the "Galaxy Trucker" board game into a distributed multiplayer Java application with Socket & RMI networking, MVC architecture, CLI & Swing/JavaFX GUI, and UML/JavaDoc.',
+          e3_badge: "Static Analysis",
+          e4_badge: "Dual Architecture",
+          e6_badge: "Hardware Design",
+          e7_badge: "Time & Memory Opt.",
           more_title: "Additional Academic & Software Projects",
           more_subtitle:
             "Distributed Java systems, formal verification, ML modeling, cryptography, VHDL & C algorithms",
@@ -958,6 +1283,13 @@
           p5_m1: "Rete a 5 Agenti",
           p5_m2: "133 Test",
           p5_m3: "2.176 Casi/min",
+          e1_badge: "Team Agile (4 Persone)",
+          e1_desc:
+            'Progetto Agile di 4 mesi in team per convertire il gioco da tavolo "Galaxy Trucker" in una piattaforma multiplayer distribuita in Java con rete client-server Socket & RMI, pattern MVC, CLI, GUI Swing/JavaFX e documentazione UML/JavaDoc.',
+          e3_badge: "Analisi Statica",
+          e4_badge: "Doppia Architettura",
+          e6_badge: "Hardware Digitale",
+          e7_badge: "Ottimizzazione C",
           more_title: "Altri Progetti Accademici & Software",
           more_subtitle:
             "Sistemi distribuiti in Java, verifica formale, modelli ML, crittografia, VHDL e algoritmi in C",
@@ -1083,48 +1415,37 @@
         });
       });
 
-      // Project domain filters
+      // Dual-mode project filters:
+      // - "all": show 5 flagship full cards + compact 7-card additional grid
+      // - specific macro-group: promote ALL matching projects into full rich cards & hide compact grid
       var filterButtons = document.querySelectorAll(".filter-btn");
-      var projectsGrid = document.querySelector("[data-projects-grid]");
       var projectCards = document.querySelectorAll(".project-card");
-      var foundationItems = document.querySelectorAll(".foundation-item");
       var foundationsWrap = document.querySelector("[data-foundations-wrap]");
+
+      function applyFilter(filter) {
+        filterButtons.forEach(function (other) {
+          other.classList.toggle("is-active", other.getAttribute("data-filter") === filter);
+        });
+
+        if (filter === "all") {
+          projectCards.forEach(function (card) {
+            var isFlagship = card.getAttribute("data-tier") === "flagship";
+            card.classList.toggle("is-hidden", !isFlagship);
+          });
+          if (foundationsWrap) foundationsWrap.classList.remove("is-hidden");
+        } else {
+          projectCards.forEach(function (card) {
+            var cats = (card.getAttribute("data-categories") || "").split(/\s+/);
+            var visible = cats.indexOf(filter) !== -1;
+            card.classList.toggle("is-hidden", !visible);
+          });
+          if (foundationsWrap) foundationsWrap.classList.add("is-hidden");
+        }
+      }
 
       filterButtons.forEach(function (btn) {
         btn.addEventListener("click", function () {
-          var filter = btn.getAttribute("data-filter");
-
-          filterButtons.forEach(function (other) {
-            other.classList.toggle("is-active", other === btn);
-          });
-
-          var visibleFlagships = 0;
-          projectCards.forEach(function (card) {
-            var cats = (card.getAttribute("data-categories") || "").split(/\s+/);
-            var visible = filter === "all" || cats.indexOf(filter) !== -1;
-            card.classList.toggle("is-hidden", !visible);
-            if (visible) visibleFlagships += 1;
-          });
-
-          if (projectsGrid) {
-            projectsGrid.classList.toggle("is-hidden", visibleFlagships === 0);
-          }
-
-          var visibleFoundations = 0;
-          foundationItems.forEach(function (item) {
-            var cats = (item.getAttribute("data-categories") || "").split(/\s+/);
-            var visible = filter === "all" || cats.indexOf(filter) !== -1;
-            item.classList.toggle("is-hidden", !visible);
-            if (visible) visibleFoundations += 1;
-          });
-
-          if (foundationsWrap) {
-            foundationsWrap.classList.toggle("is-hidden", visibleFoundations === 0);
-            foundationsWrap.classList.toggle(
-              "foundations-wrap--standalone",
-              visibleFlagships === 0
-            );
-          }
+          applyFilter(btn.getAttribute("data-filter"));
         });
       });
     })();
