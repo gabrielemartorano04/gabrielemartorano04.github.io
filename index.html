@@ -81,6 +81,7 @@
               href="./Gabriele_Martorano_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
+              data-cv-link
               data-i18n="cta_cv"
             >
               Download CV (PDF)
@@ -1038,6 +1039,7 @@
               href="./Gabriele_Martorano_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
+              data-cv-link
               data-i18n="contact_cv"
             >
               CV (PDF)
@@ -1309,7 +1311,7 @@
           edu1_desc:
             "Percorso in inglese focalizzato su Intelligenza Artificiale, Machine Learning, Computer Vision, Data Analysis e Sistemi Autonomi.",
           edu1_highlight:
-            '<strong>Programma Interdisciplinare in Smart Wearable Technologies</strong> (Politecnico di Milano &times; <strong>EssilorLuxottica</strong>): integrato nel piano di studi magistrale tra Sensor Systems, Smart Wearables Design &amp; Prototyping, Wearable Systems Lab e Analog &amp; Digital Holography, con rilascio del badge ufficiale e Diploma Supplement alla laurea. <a href="https://www.polimi.it/en/research/partnerships-with-companies-jrp/essilorluxottica/interdisciplinary-programme" target="_blank" rel="noopener noreferrer">Dettagli programma &rarr;</a>',
+            '<strong>Programma Interdisciplinare in Smart Wearable Technologies</strong> (Politecnico di Milano &times; <strong>EssilorLuxottica</strong>): integrato nel piano di studi magistrale tra Sensor Systems, Smart Wearables Design &amp; Prototyping, Wearable Systems Lab e Analog &amp; Digital Holography, con rilascio del badge ufficiale e Diploma Supplement alla laurea. <a href="https://www.polimi.it/ricerca/partnership-con-le-imprese-jrp/essilorluxottica/programma-interdisciplinare" target="_blank" rel="noopener noreferrer">Dettagli programma &rarr;</a>',
           edu2_period: "Gen 2026 – Apr 2026",
           edu2_grade: "Media GPA: 3.50 / 4.30 (scala canadese)",
           edu2_degree: "Programma di Scambio Internazionale",
@@ -1378,6 +1380,12 @@
         document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
           var key = el.getAttribute("data-i18n-html");
           if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+
+        var cvHref =
+          lang === "it" ? "./Gabriele_Martorano_CV_IT.pdf" : "./Gabriele_Martorano_CV.pdf";
+        document.querySelectorAll("[data-cv-link]").forEach(function (link) {
+          link.setAttribute("href", cvHref);
         });
 
         langBtns.forEach(function (btn) {

@@ -13,7 +13,7 @@ A lightweight, static portfolio designed for recruiters and engineering teams to
 
 * **Automatic Bilingual Localization (EN / IT):** Automatically detects browser language (defaulting to English for non-Italian locales) with a manual toggle.
 * **System-Adaptive Appearance:** Matches the visitor's system light/dark mode preference automatically.
-* **Interactive Project Filtering:** Filterable project showcase with custom visuals, key metrics, direct repository links, and PDF CV download.
+* **Interactive Project Filtering:** Filterable project showcase with custom visuals, key metrics, direct repository links, and language-matched EN/IT PDF CV downloads.
 
 ---
 
@@ -34,7 +34,8 @@ A lightweight, static portfolio designed for recruiters and engineering teams to
 gabrielemartorano04.github.io/
 ├── index.html                  # Main portfolio markup, bilingual copy & filtering logic
 ├── styles.css                  # Responsive layout & automatic light/dark theme styling
-├── Gabriele_Martorano_CV.pdf   # Downloadable general engineering CV
+├── Gabriele_Martorano_CV.pdf    # Downloadable English general engineering CV
+├── Gabriele_Martorano_CV_IT.pdf # Downloadable Italian general engineering CV
 ├── hero-photo.jpg              # Hero section background portrait
 ├── og-preview.jpg              # OpenGraph social preview banner
 ├── an2dl-banner.jpg            # AN2DL Galaxy Classification project visual
