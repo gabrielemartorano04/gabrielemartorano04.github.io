@@ -846,6 +846,12 @@ button {
   color: var(--ink);
 }
 
+.edu-sub {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
 .edu-degree {
   margin: 0;
   font-size: 17.5px;
