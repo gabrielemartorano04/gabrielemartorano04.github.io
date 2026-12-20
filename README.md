@@ -36,6 +36,7 @@ gabrielemartorano04.github.io/
 ├── styles.css                  # Responsive layout & automatic light/dark theme styling
 ├── Gabriele_Martorano_CV.pdf    # Downloadable English general engineering CV
 ├── Gabriele_Martorano_CV_IT.pdf # Downloadable Italian general engineering CV
+├── TOEFL_iBT_Score_Report.pdf   # Privacy-sanitized TOEFL iBT score report
 ├── hero-photo.jpg              # Hero section background portrait
 ├── og-preview.jpg              # OpenGraph social preview banner
 ├── an2dl-banner.jpg            # AN2DL Galaxy Classification project visual
