@@ -32,6 +32,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
     rel="stylesheet"
   />
+  <script>if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.documentElement.classList.add("js-motion"); }</script>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -65,14 +66,14 @@
 
       <div class="container">
         <div class="hero-copy">
-          <div class="status-pill">
+          <div class="status-pill hero-anim" style="--delay: 0ms">
             <span class="status-dot" aria-hidden="true"></span>
             <span data-i18n="hero_status">Milan, Italy · Open to International Opportunities</span>
           </div>
 
-          <h1 class="hero-title">Gabriele Martorano</h1>
+          <h1 class="hero-title hero-anim" style="--delay: 70ms">Gabriele Martorano</h1>
 
-          <p class="hero-headline" data-i18n-html="hero_headline">
+          <p class="hero-headline hero-anim" style="--delay: 140ms" data-i18n-html="hero_headline">
             MSc Computer Science &amp; Engineering student at
             <strong>Politecnico di Milano</strong> — focusing on
             <strong>Applied AI</strong>, <strong>Computer Vision</strong>,
@@ -80,7 +81,7 @@
             <strong>Autonomous Systems</strong>.
           </p>
 
-          <div class="hero-actions">
+          <div class="hero-actions hero-anim" style="--delay: 210ms">
             <a
               class="btn btn-primary"
               href="./Gabriele_Martorano_CV.pdf"
@@ -114,20 +115,20 @@
         </div>
 
         <div class="kpi-grid" aria-label="Key academic and engineering highlights">
-          <div class="kpi-card">
-            <div class="kpi-value">2<sup>nd</sup> / 176</div>
+          <div class="kpi-card hero-anim" style="--delay: 260ms" data-spotlight>
+            <div class="kpi-value"><span data-count="2">2</span><sup>nd</sup> / <span data-count="176">176</span></div>
             <div class="kpi-label" data-i18n="kpi_1_label">Deep Learning CV Challenge</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-value">25.78 / 30</div>
+          <div class="kpi-card hero-anim" style="--delay: 320ms" data-spotlight>
+            <div class="kpi-value"><span data-count="25.78" data-decimals="2">25.78</span> / 30</div>
             <div class="kpi-label" data-i18n="kpi_2_label">MSc GPA · Politecnico di Milano</div>
           </div>
-          <div class="kpi-card">
+          <div class="kpi-card hero-anim" style="--delay: 380ms" data-spotlight>
             <div class="kpi-value">EssilorLuxottica</div>
             <div class="kpi-label" data-i18n="kpi_3_label">Smart Wearables Program</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-value">3.50 / 4.30</div>
+          <div class="kpi-card hero-anim" style="--delay: 440ms" data-spotlight>
+            <div class="kpi-value"><span data-count="3.50" data-decimals="2">3.50</span> / 4.30</div>
             <div class="kpi-label" data-i18n="kpi_4_label">Exchange GPA · Ontario Tech (Canada)</div>
           </div>
         </div>
@@ -137,7 +138,7 @@
     <!-- Focus Areas -->
     <section id="focus" class="section section--after-hero">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <div>
             <span class="section-kicker" data-i18n="focus_kicker">01 / Engineering Direction</span>
             <h2 class="section-title" data-i18n="focus_title">Focus Areas</h2>
@@ -148,7 +149,7 @@
         </div>
 
         <div class="focus-grid">
-          <article class="focus-card">
+          <article class="focus-card" data-reveal data-spotlight style="--reveal-delay: 0ms">
             <span class="focus-index">01</span>
             <h3 data-i18n="focus_1_title">Applied AI &amp; Computer Vision</h3>
             <p data-i18n="focus_1_desc">
@@ -156,7 +157,7 @@
             </p>
           </article>
 
-          <article class="focus-card">
+          <article class="focus-card" data-reveal data-spotlight style="--reveal-delay: 80ms">
             <span class="focus-index">02</span>
             <h3 data-i18n="focus_2_title">Smart Wearables &amp; Edge Systems</h3>
             <p data-i18n="focus_2_desc">
@@ -164,7 +165,7 @@
             </p>
           </article>
 
-          <article class="focus-card">
+          <article class="focus-card" data-reveal data-spotlight style="--reveal-delay: 160ms">
             <span class="focus-index">03</span>
             <h3 data-i18n="focus_3_title">Autonomous Systems &amp; Control</h3>
             <p data-i18n="focus_3_desc">
@@ -178,7 +179,7 @@
     <!-- Projects -->
     <section id="projects" class="section">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <div>
             <span class="section-kicker" data-i18n="proj_kicker">02 / Portfolio</span>
             <h2 class="section-title" data-i18n="proj_title">Projects</h2>
@@ -196,9 +197,9 @@
           </div>
         </div>
 
-        <div class="projects-grid" data-projects-grid>
+        <div class="projects-grid" data-projects-grid data-active-filter="all">
           <!-- Flagship 1: AN2DL -->
-          <article class="project-card" data-tier="flagship" data-categories="ai">
+          <article class="project-card project-card--featured" data-tier="flagship" data-categories="ai" data-reveal data-spotlight>
             <div class="project-media">
               <img
                 src="./an2dl-banner.jpg"
@@ -235,7 +236,7 @@
           </article>
 
           <!-- Flagship 2: Autonomous Vehicles -->
-          <article class="project-card" data-tier="flagship" data-categories="autonomous ai">
+          <article class="project-card" data-tier="flagship" data-categories="autonomous ai" data-reveal data-spotlight style="--reveal-delay: 0ms">
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
@@ -260,9 +261,9 @@
                 <rect x="444" y="210" width="96" height="46" rx="8" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4" />
                 <text x="492" y="233" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600">LEAD</text>
                 <polygon points="172,223 444,174 444,274 172,243" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
-                <line x1="172" y1="233" x2="444" y2="233" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="5 5" />
-                <circle cx="172" cy="233" r="4.5" fill="var(--accent)" />
-                <circle cx="444" cy="233" r="4.5" fill="var(--accent)" />
+                <line class="svg-flow" x1="172" y1="233" x2="444" y2="233" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="5 5" />
+                <circle class="svg-node" cx="172" cy="233" r="4.5" fill="var(--accent)" />
+                <circle class="svg-node" cx="444" cy="233" r="4.5" fill="var(--accent)" />
               </svg>
             </div>
             <div class="project-body">
@@ -286,17 +287,17 @@
           </article>
 
           <!-- Flagship 3: Neural Holography -->
-          <article class="project-card" data-tier="flagship" data-categories="wearables ai">
+          <article class="project-card" data-tier="flagship" data-categories="wearables ai" data-reveal data-spotlight style="--reveal-delay: 80ms">
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
                 <circle cx="188" cy="180" r="112" stroke="currentColor" stroke-opacity="0.14" stroke-width="1.5" />
-                <circle cx="188" cy="180" r="82" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
-                <circle cx="188" cy="180" r="52" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="1.75" />
-                <circle cx="188" cy="180" r="22" stroke="var(--accent)" stroke-width="2.2" />
-                <line x1="188" y1="128" x2="408" y2="108" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
-                <line x1="188" y1="180" x2="408" y2="180" stroke="var(--accent)" stroke-width="2.2" />
-                <line x1="188" y1="232" x2="408" y2="252" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
+                <circle class="svg-ring svg-ring--delay" cx="188" cy="180" r="82" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+                <circle class="svg-ring" cx="188" cy="180" r="52" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="1.75" />
+                <circle class="svg-ring svg-ring--delay" cx="188" cy="180" r="22" stroke="var(--accent)" stroke-width="2.2" />
+                <line class="svg-flow" x1="188" y1="128" x2="408" y2="108" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
+                <line class="svg-flow" x1="188" y1="180" x2="408" y2="180" stroke="var(--accent)" stroke-width="2.2" />
+                <line class="svg-flow" x1="188" y1="232" x2="408" y2="252" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.5" />
                 <rect x="408" y="80" width="184" height="200" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.2" />
                 <text x="500" y="124" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600">INT8 CGH</text>
                 <text x="500" y="158" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">~53 KB Model</text>
@@ -333,7 +334,7 @@
           </article>
 
           <!-- Flagship 4: Embedded Sensor Systems -->
-          <article class="project-card" data-tier="flagship" data-categories="wearables autonomous">
+          <article class="project-card" data-tier="flagship" data-categories="wearables autonomous" data-reveal data-spotlight style="--reveal-delay: 0ms">
             <div class="project-media project-media--pcb">
               <img
                 src="./stm32-board.jpg"
@@ -370,7 +371,7 @@
           </article>
 
           <!-- Flagship 5: MACH Hackathon -->
-          <article class="project-card" data-tier="flagship" data-categories="ai">
+          <article class="project-card" data-tier="flagship" data-categories="ai" data-reveal data-spotlight style="--reveal-delay: 80ms">
             <div class="project-media">
               <img
                 src="./mach-banner.jpg"
@@ -407,7 +408,7 @@
           </article>
 
           <!-- Extended 1: Galaxy Trucker (hidden in "All", promoted to full card in specific category filter) -->
-          <article class="project-card is-hidden" data-tier="extended" data-categories="software">
+          <article class="project-card is-hidden" data-tier="extended" data-categories="software" data-reveal data-spotlight>
             <div class="project-media project-media--galaxy">
               <img
                 src="./galaxy-trucker.jpg"
@@ -444,7 +445,7 @@
           </article>
 
           <!-- Extended 2: Telco Churn ML -->
-          <article class="project-card is-hidden" data-tier="extended" data-categories="ai">
+          <article class="project-card is-hidden" data-tier="extended" data-categories="ai" data-reveal data-spotlight>
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
@@ -454,9 +455,9 @@
                 <text x="148" y="180" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">Random Forest</text>
                 <rect x="64" y="232" width="168" height="48" rx="8" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="148" y="256" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">Neural MLP</text>
-                <line x1="232" y1="104" x2="360" y2="165" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.6" />
-                <line x1="232" y1="180" x2="360" y2="180" stroke="var(--accent)" stroke-width="2" />
-                <line x1="232" y1="256" x2="360" y2="195" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.6" />
+                <line class="svg-flow" x1="232" y1="104" x2="360" y2="165" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.6" />
+                <line class="svg-flow" x1="232" y1="180" x2="360" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line class="svg-flow" x1="232" y1="256" x2="360" y2="195" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.6" />
                 <rect x="360" y="104" width="216" height="152" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="468" y="154" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">CHURN PIPELINE</text>
                 <text x="468" y="182" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Feature Tuning</text>
@@ -492,18 +493,18 @@
           </article>
 
           <!-- Extended 3: Mobility App Formal Verification -->
-          <article class="project-card is-hidden" data-tier="extended" data-categories="autonomous software">
+          <article class="project-card is-hidden" data-tier="extended" data-categories="autonomous software" data-reveal data-spotlight>
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
                 <rect x="48" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="126" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">ALLOY SPEC</text>
                 <text x="126" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">System Model</text>
-                <line x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line class="svg-flow" x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
                 <rect x="244" y="114" width="152" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="320" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">LOGIC CHECK</text>
                 <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Predicate CFG</text>
-                <line x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line class="svg-flow" x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
                 <rect x="436" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
                 <text x="514" y="166" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">VERIFIED</text>
                 <text x="514" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Deadlock-Free</text>
@@ -538,7 +539,7 @@
           </article>
 
           <!-- Extended 4: Full-Stack Music Playlist Web App -->
-          <article class="project-card is-hidden" data-tier="extended" data-categories="software">
+          <article class="project-card is-hidden" data-tier="extended" data-categories="software" data-reveal data-spotlight>
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
@@ -548,12 +549,12 @@
                 <rect x="52" y="194" width="168" height="78" rx="10" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="136" y="226" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">RIA JS SPA</text>
                 <text x="136" y="250" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">AJAX · Drag &amp; Drop</text>
-                <line x1="220" y1="127" x2="262" y2="170" stroke="var(--accent)" stroke-width="1.8" />
-                <line x1="220" y1="233" x2="262" y2="190" stroke="var(--accent)" stroke-width="1.8" />
+                <line class="svg-flow" x1="220" y1="127" x2="262" y2="170" stroke="var(--accent)" stroke-width="1.8" />
+                <line class="svg-flow" x1="220" y1="233" x2="262" y2="190" stroke="var(--accent)" stroke-width="1.8" />
                 <rect x="262" y="114" width="146" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
                 <text x="335" y="168" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">JAVA EE</text>
                 <text x="335" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600">Servlets &amp; JDBC</text>
-                <line x1="408" y1="180" x2="444" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
+                <line class="svg-flow" x1="408" y1="180" x2="444" y2="180" stroke="currentColor" stroke-opacity="0.4" stroke-width="2" />
                 <rect x="444" y="122" width="144" height="116" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="516" y="168" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">MySQL</text>
                 <text x="516" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">Relational DB</text>
@@ -588,18 +589,18 @@
           </article>
 
           <!-- Extended 5: Secure Purchase Order System -->
-          <article class="project-card is-hidden" data-tier="extended" data-categories="software">
+          <article class="project-card is-hidden" data-tier="extended" data-categories="software" data-reveal data-spotlight>
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
                 <rect x="48" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="126" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">RSA-2048</text>
                 <text x="126" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Key Exchange</text>
-                <line x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line class="svg-flow" x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
                 <rect x="244" y="114" width="152" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
                 <text x="320" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">AES-256-CBC</text>
                 <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">Hybrid Cipher</text>
-                <line x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line class="svg-flow" x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
                 <rect x="436" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="514" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">SHA-256</text>
                 <text x="514" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Anti-Replay</text>
@@ -634,18 +635,18 @@
           </article>
 
           <!-- Extended 6: VHDL Digital Hardware -->
-          <article class="project-card is-hidden" data-tier="extended" data-categories="wearables autonomous">
+          <article class="project-card is-hidden" data-tier="extended" data-categories="wearables autonomous" data-reveal data-spotlight>
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
                 <rect x="48" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="126" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">VHDL RTL</text>
                 <text x="126" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Custom Logic</text>
-                <line x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line class="svg-flow" x1="204" y1="180" x2="244" y2="180" stroke="var(--accent)" stroke-width="2" />
                 <rect x="244" y="114" width="152" height="132" rx="12" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.8" />
                 <text x="320" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">SYNTHESIS</text>
                 <text x="320" y="196" text-anchor="middle" dominant-baseline="middle" fill="var(--accent)" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">Gate Opt.</text>
-                <line x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
+                <line class="svg-flow" x1="396" y1="180" x2="436" y2="180" stroke="var(--accent)" stroke-width="2" />
                 <rect x="436" y="114" width="156" height="132" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.22" />
                 <text x="514" y="166" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">WAVEFORM</text>
                 <text x="514" y="196" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Cycle Latency</text>
@@ -680,7 +681,7 @@
           </article>
 
           <!-- Extended 7: C Algorithmic Optimization (Movhex) -->
-          <article class="project-card is-hidden" data-tier="extended" data-categories="autonomous software">
+          <article class="project-card is-hidden" data-tier="extended" data-categories="autonomous software" data-reveal data-spotlight>
             <div class="project-media" aria-hidden="true">
               <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect width="640" height="360" fill="currentColor" fill-opacity="0.02" />
@@ -688,9 +689,9 @@
                 <polygon points="150,120 190,143 190,189 150,212 110,189 110,143" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.8" />
                 <polygon points="230,120 270,143 270,189 230,212 190,189 190,143" stroke="var(--accent)" stroke-width="2" fill="var(--accent)" fill-opacity="0.08" />
                 <polygon points="310,120 350,143 350,189 310,212 270,189 270,143" stroke="var(--accent)" stroke-width="2" fill="var(--accent)" fill-opacity="0.08" />
-                <polyline points="150,166 230,166 310,166" stroke="var(--accent)" stroke-width="2.4" />
-                <circle cx="150" cy="166" r="4.5" fill="var(--accent)" />
-                <circle cx="310" cy="166" r="4.5" fill="var(--accent)" />
+                <polyline class="svg-flow" points="150,166 230,166 310,166" stroke="var(--accent)" stroke-width="2.4" />
+                <circle class="svg-node" cx="150" cy="166" r="4.5" fill="var(--accent)" />
+                <circle class="svg-node" cx="310" cy="166" r="4.5" fill="var(--accent)" />
                 <rect x="404" y="106" width="184" height="148" rx="12" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.2" />
                 <text x="496" y="156" text-anchor="middle" dominant-baseline="middle" fill="currentColor" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">MOVHEX C ENGINE</text>
                 <text x="496" y="184" text-anchor="middle" dominant-baseline="middle" fill="currentColor" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">Shortest-Path Graph</text>
@@ -727,7 +728,7 @@
         </div>
 
         <!-- Additional Academic & Software Projects Compact Summary (shown ONLY in "All" mode) -->
-        <div class="foundations-wrap" data-foundations-wrap>
+        <div class="foundations-wrap" data-foundations-wrap data-reveal>
           <div class="foundations-header">
             <h3 data-i18n="more_title">Additional Academic &amp; Software Projects</h3>
             <span data-i18n="more_subtitle">Distributed Java systems, formal verification, ML modeling, cryptography, VHDL &amp; C algorithms</span>
@@ -735,6 +736,7 @@
           <div class="foundations-grid">
             <a
               class="foundation-item"
+              data-spotlight
               href="https://github.com/gabrielemartorano04/ing-sw-2025-Lorusso-Manzoni-Martorano-Morciano"
               target="_blank"
               rel="noopener noreferrer"
@@ -751,6 +753,7 @@
 
             <a
               class="foundation-item"
+              data-spotlight
               href="https://github.com/gabrielemartorano04/GabrieleMartorano_MachineLearning_25-26"
               target="_blank"
               rel="noopener noreferrer"
@@ -767,6 +770,7 @@
 
             <a
               class="foundation-item"
+              data-spotlight
               href="https://github.com/gabrielemartorano04/LorussoMartorano"
               target="_blank"
               rel="noopener noreferrer"
@@ -783,6 +787,7 @@
 
             <a
               class="foundation-item"
+              data-spotlight
               href="https://github.com/gabrielemartorano04/project_TIW"
               target="_blank"
               rel="noopener noreferrer"
@@ -799,6 +804,7 @@
 
             <a
               class="foundation-item"
+              data-spotlight
               href="https://github.com/gabrielemartorano04/GabrieleMartorano_ComputerSecurity_25-26"
               target="_blank"
               rel="noopener noreferrer"
@@ -815,6 +821,7 @@
 
             <a
               class="foundation-item"
+              data-spotlight
               href="https://github.com/gabrielemartorano04/MartoranoLorusso_RL_24-25"
               target="_blank"
               rel="noopener noreferrer"
@@ -831,6 +838,7 @@
 
             <a
               class="foundation-item"
+              data-spotlight
               href="https://github.com/gabrielemartorano04/GabrieleMartorano_API_24-25"
               target="_blank"
               rel="noopener noreferrer"
@@ -852,15 +860,20 @@
     <!-- Education -->
     <section id="education" class="section">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <div>
             <span class="section-kicker" data-i18n="edu_kicker">03 / Academic Path</span>
             <h2 class="section-title" data-i18n="edu_title">Education</h2>
           </div>
         </div>
 
-        <div class="timeline">
-          <article class="edu-item">
+        <div class="timeline" data-timeline>
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-fill" data-timeline-fill></div>
+          </div>
+
+          <article class="edu-item" data-reveal data-spotlight>
+            <span class="edu-node" aria-hidden="true"></span>
             <div>
               <div class="edu-period" data-i18n="edu1_period">Sep 2025 – Expected Dec 2027</div>
               <div class="edu-grade" data-i18n="edu1_grade">GPA: 25.78 / 30</div>
@@ -884,7 +897,8 @@
             </div>
           </article>
 
-          <article class="edu-item">
+          <article class="edu-item" data-reveal data-spotlight style="--reveal-delay: 60ms">
+            <span class="edu-node" aria-hidden="true"></span>
             <div>
               <div class="edu-period" data-i18n="edu2_period">Jan 2026 – Apr 2026</div>
               <div class="edu-grade" data-i18n="edu2_grade">GPA: 3.50 / 4.30 (Canadian scale)</div>
@@ -898,7 +912,8 @@
             </div>
           </article>
 
-          <article class="edu-item">
+          <article class="edu-item" data-reveal data-spotlight style="--reveal-delay: 100ms">
+            <span class="edu-node" aria-hidden="true"></span>
             <div>
               <div class="edu-period" data-i18n="edu3_period">Sep 2022 – Sep 2025</div>
               <div class="edu-grade" data-i18n="edu3_grade">Final Grade: 91 / 110</div>
@@ -913,7 +928,8 @@
             </div>
           </article>
 
-          <article class="edu-item">
+          <article class="edu-item" data-reveal data-spotlight style="--reveal-delay: 140ms">
+            <span class="edu-node" aria-hidden="true"></span>
             <div>
               <div class="edu-period" data-i18n="edu4_period">Sep 2018 – Jul 2022</div>
               <div class="edu-grade" data-i18n="edu4_grade">Final Grade: 90 / 100</div>
@@ -933,7 +949,7 @@
     <!-- Skills, Languages & Beyond Engineering -->
     <section id="skills" class="section">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <div>
             <span class="section-kicker" data-i18n="skills_kicker">04 / Toolkit &amp; Background</span>
             <h2 class="section-title" data-i18n="skills_title">Skills, Languages &amp; Beyond Engineering</h2>
@@ -941,7 +957,7 @@
         </div>
 
         <div class="skills-grid">
-          <div class="info-card">
+          <div class="info-card" data-reveal data-spotlight style="--reveal-delay: 0ms">
             <h3 data-i18n="skills_ai_title">AI, Data &amp; Simulation</h3>
             <div class="chip-list">
               <span class="chip">PyTorch</span>
@@ -957,7 +973,7 @@
             </div>
           </div>
 
-          <div class="info-card">
+          <div class="info-card" data-reveal data-spotlight style="--reveal-delay: 80ms">
             <h3 data-i18n="skills_hw_title">Hardware, Embedded &amp; Control</h3>
             <div class="chip-list">
               <span class="chip">Python</span>
@@ -975,7 +991,7 @@
             </div>
           </div>
 
-          <div class="info-card">
+          <div class="info-card" data-reveal data-spotlight style="--reveal-delay: 120ms">
             <h3 data-i18n="lang_title">Languages</h3>
             <ul class="info-list">
               <li data-i18n-html="lang_it">
@@ -995,7 +1011,7 @@
             </ul>
           </div>
 
-          <div class="info-card">
+          <div class="info-card" data-reveal data-spotlight style="--reveal-delay: 160ms">
             <h3 data-i18n="beyond_title">Beyond Engineering</h3>
             <ul class="info-list">
               <li data-i18n-html="beyond_imun">
@@ -1013,7 +1029,7 @@
     <!-- Contact -->
     <section id="contact" class="section">
       <div class="container">
-        <div class="contact-card">
+        <div class="contact-card" data-reveal data-spotlight>
           <div class="contact-copy">
             <h2 data-i18n="contact_title">Let’s Connect</h2>
             <p data-i18n="contact_desc">
@@ -1418,31 +1434,62 @@
       });
 
       // Dual-mode project filters:
-      // - "all": show 5 flagship full cards + compact 7-card additional grid
+      // - "all": show 5 flagship full cards (#1 wide featured hero card) + compact 7-card additional grid
       // - specific macro-group: promote ALL matching projects into full rich cards & hide compact grid
       var filterButtons = document.querySelectorAll(".filter-btn");
+      var projectsGrid = document.querySelector("[data-projects-grid]");
       var projectCards = document.querySelectorAll(".project-card");
       var foundationsWrap = document.querySelector("[data-foundations-wrap]");
+      var prefersReducedMotion =
+        window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var inViewObserver = null;
 
       function applyFilter(filter) {
         filterButtons.forEach(function (other) {
           other.classList.toggle("is-active", other.getAttribute("data-filter") === filter);
         });
 
-        if (filter === "all") {
-          projectCards.forEach(function (card) {
-            var isFlagship = card.getAttribute("data-tier") === "flagship";
-            card.classList.toggle("is-hidden", !isFlagship);
-          });
-          if (foundationsWrap) foundationsWrap.classList.remove("is-hidden");
-        } else {
-          projectCards.forEach(function (card) {
-            var cats = (card.getAttribute("data-categories") || "").split(/\s+/);
-            var visible = cats.indexOf(filter) !== -1;
-            card.classList.toggle("is-hidden", !visible);
-          });
-          if (foundationsWrap) foundationsWrap.classList.add("is-hidden");
+        if (projectsGrid) {
+          projectsGrid.setAttribute("data-active-filter", filter);
         }
+
+        var visibleIdx = 0;
+        projectCards.forEach(function (card) {
+          var shouldShow;
+          if (filter === "all") {
+            shouldShow = card.getAttribute("data-tier") === "flagship";
+          } else {
+            var cats = (card.getAttribute("data-categories") || "").split(/\s+/);
+            shouldShow = cats.indexOf(filter) !== -1;
+          }
+
+          card.classList.toggle("is-hidden", !shouldShow);
+          card.classList.remove("is-filter-enter");
+
+          if (shouldShow) {
+            card.classList.add("is-visible");
+            if (!prefersReducedMotion) {
+              void card.offsetWidth;
+              card.style.setProperty("--filter-delay", visibleIdx * 45 + "ms");
+              card.classList.add("is-filter-enter");
+            }
+            if (inViewObserver) {
+              inViewObserver.unobserve(card);
+              inViewObserver.observe(card);
+            }
+            visibleIdx += 1;
+          } else {
+            card.classList.remove("is-in-view");
+          }
+        });
+
+        if (foundationsWrap) {
+          foundationsWrap.classList.toggle("is-hidden", filter !== "all");
+          if (filter === "all") foundationsWrap.classList.add("is-visible");
+        }
+
+        scheduleScrollUpdate();
       }
 
       filterButtons.forEach(function (btn) {
@@ -1450,6 +1497,202 @@
           applyFilter(btn.getAttribute("data-filter"));
         });
       });
+
+      // ======================================================================
+      // Apple Precision Motion Engine (GPU-only · reduced-motion aware)
+      // ======================================================================
+
+      var siteHeader = document.querySelector(".site-header");
+      var heroSection = document.querySelector(".hero");
+      var heroImg = document.querySelector(".hero-bg-img");
+      var heroCopy = document.querySelector(".hero-copy");
+      var navLinks = Array.prototype.slice.call(
+        document.querySelectorAll(".nav-links a[href^='#']")
+      );
+      var trackedSections = navLinks
+        .map(function (link) {
+          var id = link.getAttribute("href").slice(1);
+          var el = document.getElementById(id);
+          return el ? { link: link, el: el } : null;
+        })
+        .filter(Boolean);
+      var timelineEl = document.querySelector("[data-timeline]");
+      var timelineFill = document.querySelector("[data-timeline-fill]");
+      var eduItems = Array.prototype.slice.call(
+        document.querySelectorAll(".edu-item")
+      );
+      var parallaxMedia = Array.prototype.slice.call(
+        document.querySelectorAll(".project-card .project-media img")
+      );
+
+      // Assign stagger delays to skill chips once
+      document.querySelectorAll(".info-card").forEach(function (card) {
+        card.querySelectorAll(".chip").forEach(function (chip, idx) {
+          chip.style.setProperty("--chip-delay", Math.min(idx * 28, 280) + "ms");
+        });
+      });
+
+      // Count-up animation for numeric KPI values
+      function runKpiCounters() {
+        var counters = document.querySelectorAll("[data-count]");
+        var duration = 900;
+        var start = performance.now();
+
+        counters.forEach(function (el) {
+          var target = parseFloat(el.getAttribute("data-count"));
+          var decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
+          if (isNaN(target)) return;
+
+          function tick(now) {
+            var t = Math.min(1, (now - start) / duration);
+            var eased = 1 - Math.pow(1 - t, 3);
+            var current = target * eased;
+            el.textContent = decimals > 0 ? current.toFixed(decimals) : String(Math.round(current));
+            if (t < 1) {
+              requestAnimationFrame(tick);
+            } else {
+              el.textContent = decimals > 0 ? target.toFixed(decimals) : String(target);
+            }
+          }
+          requestAnimationFrame(tick);
+        });
+      }
+
+      if (prefersReducedMotion) {
+        document.querySelectorAll("[data-reveal]").forEach(function (el) {
+          el.classList.add("is-visible");
+        });
+        eduItems.forEach(function (item) {
+          item.classList.add("is-lit");
+        });
+      } else {
+        requestAnimationFrame(function () {
+          htmlEl.classList.add("is-loaded");
+          setTimeout(runKpiCounters, 220);
+        });
+
+        // IntersectionObserver 1: Scroll Reveals
+        var revealObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: "0px 0px -36px 0px" }
+        );
+        document.querySelectorAll("[data-reveal]").forEach(function (el) {
+          revealObserver.observe(el);
+        });
+
+        // IntersectionObserver 2: Pause SVG animations & parallax when off-screen
+        inViewObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              entry.target.classList.toggle("is-in-view", entry.isIntersecting);
+            });
+          },
+          { threshold: 0.05, rootMargin: "80px 0px 80px 0px" }
+        );
+        projectCards.forEach(function (card) {
+          if (!card.classList.contains("is-hidden")) {
+            inViewObserver.observe(card);
+          }
+        });
+      }
+
+      var scrollTicking = false;
+      function updateScrollEffects() {
+        scrollTicking = false;
+        var scrollY = window.scrollY || window.pageYOffset || 0;
+        var vh = window.innerHeight || 800;
+
+        // 1. Header elevation on scroll
+        if (siteHeader) {
+          siteHeader.classList.toggle("is-scrolled", scrollY > 12);
+        }
+
+        // 2. Scroll-spy active nav link
+        var activeItem = null;
+        var spyOffset = scrollY + Math.min(220, vh * 0.3);
+        trackedSections.forEach(function (item) {
+          if (item.el.offsetTop <= spyOffset) {
+            activeItem = item;
+          }
+        });
+        if (scrollY + vh >= document.documentElement.scrollHeight - 8 && trackedSections.length) {
+          activeItem = trackedSections[trackedSections.length - 1];
+        }
+        trackedSections.forEach(function (item) {
+          item.link.classList.toggle("is-active", item === activeItem);
+        });
+
+        if (prefersReducedMotion) return;
+
+        // 3. Hero depth parallax (only near viewport)
+        if (heroSection && heroImg && heroCopy) {
+          var heroH = heroSection.offsetHeight || 520;
+          if (scrollY <= heroH + 140) {
+            var ratio = Math.max(0, Math.min(1, scrollY / heroH));
+            heroImg.style.setProperty("--hero-y", (ratio * 54).toFixed(2) + "px");
+            heroImg.style.setProperty("--hero-scale", (1 + ratio * 0.065).toFixed(4));
+            heroCopy.style.setProperty("--hero-copy-y", (ratio * 24).toFixed(2) + "px");
+            heroCopy.style.setProperty("--hero-copy-o", (1 - ratio * 0.35).toFixed(3));
+          }
+        }
+
+        // 4. Inner image parallax for visible project cards
+        parallaxMedia.forEach(function (img) {
+          var card = img.closest(".project-card");
+          if (!card || card.classList.contains("is-hidden") || !card.classList.contains("is-in-view")) {
+            return;
+          }
+          var rect = card.getBoundingClientRect();
+          var norm = (rect.top + rect.height * 0.5 - vh * 0.5) / (vh * 0.7);
+          var clamped = Math.max(-1, Math.min(1, norm));
+          img.style.setProperty("--media-y", (clamped * -14).toFixed(2) + "px");
+        });
+
+        // 5. Progressive Education Timeline & lit nodes
+        if (timelineEl && timelineFill) {
+          var tRect = timelineEl.getBoundingClientRect();
+          var anchorY = vh * 0.68;
+          var tProgress = Math.max(0, Math.min(1, (anchorY - tRect.top) / Math.max(1, tRect.height)));
+          timelineFill.style.transform = "scaleY(" + tProgress.toFixed(4) + ")";
+
+          var fillBottomY = tRect.top + tRect.height * tProgress;
+          eduItems.forEach(function (item) {
+            var node = item.querySelector(".edu-node");
+            if (!node) return;
+            var nRect = node.getBoundingClientRect();
+            item.classList.toggle("is-lit", fillBottomY >= nRect.top + nRect.height * 0.4);
+          });
+        }
+      }
+
+      function scheduleScrollUpdate() {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          requestAnimationFrame(updateScrollEffects);
+        }
+      }
+
+      window.addEventListener("scroll", scheduleScrollUpdate, { passive: true });
+      window.addEventListener("resize", scheduleScrollUpdate, { passive: true });
+      scheduleScrollUpdate();
+
+      // Ambient Bento Spotlight (fine-pointer desktop only)
+      if (!prefersReducedMotion && window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        document.querySelectorAll("[data-spotlight]").forEach(function (el) {
+          el.addEventListener("pointermove", function (e) {
+            var rect = el.getBoundingClientRect();
+            el.style.setProperty("--mx", e.clientX - rect.left + "px");
+            el.style.setProperty("--my", e.clientY - rect.top + "px");
+          });
+        });
+      }
     })();
   </script>
 </body>
